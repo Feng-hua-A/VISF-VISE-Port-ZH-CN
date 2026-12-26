@@ -15,7 +15,7 @@ use crate::rva;
 pub const KEY: &str = "intimacy.mission_dismiss";
 const HOLD_MS: u64 = 2_000;
 const LINE_MS: u64 = 1_000;
-pub const REFUSED: &str = "Not during a mission.";
+pub const REFUSED: &str = "任务进行中无法邀请。";
 
 static DISMISS: AtomicBool = AtomicBool::new(true);
 

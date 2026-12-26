@@ -215,15 +215,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_PRICILLA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_LIGHT_CAU, AREO_PRICILLA, 0, ITEM_GENITALS_LIGHT_CAU),
-        headline_cstr: c"TOP EARNER!! PRICILLA PACE - 25 (Crosstown) 100% REAL PICS",
-        subtitle_cstr: c"Jack of Hearts  |  $300/hr  |  Incall & Outcall  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $300] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~Hey handsome ;) It's Pricilla — #1 Top Earner at Jack of Hearts (@PriscillaKilla637). Tired of fakes & catfish? 100% REAL PICS, fishnets, thigh-highs, and zero rush.~n~~n~~y~RATES:~s~ $300 Full Hour | Outcall to your crib OR scoop me outside Jack of Hearts.~n~~n~~r~RULES:~s~ TEXT ONLY — NO BLOCKED NUMBERS, NO COPS, SERIOUS GENTLEMEN ONLY.",
-        chat_opening_cstr: c"Hey handsome ;) Saw you looking at my Fappages Top Ad. Want me to pull up to your place or scoop me at Jack of Hearts?",
-        chat_resp_cstr: c"Book Pricilla Pace ($300) — let's meet up!",
-        chat_reply_crib_cstr: c"Mmm say less babe. Heading right over to your crib now ;)",
-        chat_reply_club_cstr: c"Bet ;) Meet me outside Jack of Hearts in Crosstown — I'm ready.",
+        headline_cstr: c"头牌红人！！PRICILLA PACE - 25岁（克罗斯镇）100%真人实拍",
+        subtitle_cstr: c"红心杰克  |  $300/小时  |  上门 & 外约  |  已认证",
+        body_cstr: c"~g~[立即预约 - $300] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~嗨，帅哥 ;) 我是 Pricilla——红心杰克头号红牌（@PriscillaKilla637）。受够照骗和假号了？100% 真人实拍，渔网袜、过膝长靴，绝不催钟。~n~~n~~y~价目：~s~$300 整小时 | 可上门到你家，或到红心杰克门口接我。~n~~n~~r~规矩：~s~仅限短信——拒接隐藏号码，谢绝警察，非诚勿扰。",
+        chat_opening_cstr: c"嗨，帅哥 ;) 看到你在看我的 Fappages 置顶广告了。想让我直接去你家，还是你来红心杰克接我？",
+        chat_resp_cstr: c"预约 Pricilla Pace（$300）——咱们见一面！",
+        chat_reply_crib_cstr: c"嗯，爽快，宝贝。我现在就往你家赶 ;)",
+        chat_reply_club_cstr: c"行 ;) 来克罗斯镇红心杰克门口接我——我已经准备好了。",
     },
     // [1] MonaLi$a (Jack of Hearts, Deep Brown/Black, cs_monalisa)
     FappagesAd {
@@ -236,15 +236,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_MONALISA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_DEEP_BROWN, AREO_DEEP_A, 0, ITEM_GENITALS_DEEP_BROWN),
-        headline_cstr: c"MONALI$A - 26 (Crosstown) MONEY MAKER * LATE NIGHT SPECIAL",
-        subtitle_cstr: c"Jack of Hearts  |  $250/hr  |  Outcall / Pickup  |  Text Only",
-        body_cstr: c"~g~[BOOK NOW - $250] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~Seduction Saturdays headliner at Jack of Hearts, now taking private after-hours bookings. Thick curves, silk bustier, and VIP energy from the second I walk through your door.~n~~n~~y~DONATION:~s~ $250/hr — Cash app or bills on the nightstand.~n~~n~~r~TEXT ONLY:~s~ Don't waste my time, I don't play games.",
-        chat_opening_cstr: c"Hey baby, MonaLi$a from Fappages ;) You trying to book a private session tonight?",
-        chat_resp_cstr: c"Book MonaLi$a ($250) — let's meet up!",
-        chat_reply_crib_cstr: c"On my way to your place right now baby. Leave the door unlocked ;)",
-        chat_reply_club_cstr: c"Pull up outside Jack of Hearts and I'll hop right in ;)",
+        headline_cstr: c"MONALI$A - 26岁（克罗斯镇）吸金女王 * 深夜特惠",
+        subtitle_cstr: c"红心杰克  |  $250/小时  |  外约 / 接送  |  仅限短信",
+        body_cstr: c"~g~[立即预约 - $250] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~红心杰克“魅惑星期六”压轴红牌，现接受深夜私约。丰满曲线、丝绸束身衣，踏进你家门的那一刻起就是全程 VIP 待遇。~n~~n~~y~费用：~s~$250/小时——支持转账或直接把现金放床头柜。~n~~n~~r~仅限短信：~s~别浪费我时间，我不玩虚的。",
+        chat_opening_cstr: c"嗨，宝贝，我是 Fappages 上的 MonaLi$a ;) 今晚想约场私人局吗？",
+        chat_resp_cstr: c"预约 MonaLi$a（$250）——咱们见一面！",
+        chat_reply_crib_cstr: c"宝贝，我现在就去你家。门别反锁哦 ;)",
+        chat_reply_club_cstr: c"把车开到红心杰克门口，我马上上车 ;)",
     },
     // [2] Vicki (Delights Cabaret, Tanned Caucasian, cs_vicki — live-verified genitals!)
     FappagesAd {
@@ -257,15 +257,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_VICKI,
         badge_tex_id: TEX_CONTACT_VICKI,
         pickup_pos: CLUB_DELIGHTS_POS,
-        pickup_area_name: "Delights Cabaret in Port Gellhorn",
+        pickup_area_name: "格尔霍恩港欢愉歌舞厅",
         nude_profile: FemaleNudeProfile::stripper(NIP_VICKI, AREO_VICKI, STAGE_SKIN_VICKI, ITEM_GENITALS_VICKI_TAN),
-        headline_cstr: c"VICKI - 24 (Port Gellhorn) ULTIMATE EXPERIENCE!! TONIGHT ONLY",
-        subtitle_cstr: c"Delights Cabaret  |  $200/hr  |  Incall & Outcall  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $200] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES LEONIDA >> ESCORTS >> PORT GELLHORN~s~~n~~n~Hey y'all, it's Vicki from Delights Cabaret (@VickiSings)! Off stage early tonight and looking for some fun. Sun-kissed tan, wild attitude, and I promise I'm way more fun off the pole than on it.~n~~n~~y~RATES:~s~ $200/hr | Happy to drive over to your place or meet outside Delights.~n~~n~~r~NO DRAMA — TEXT TO BOOK!~s~",
-        chat_opening_cstr: c"Hey cutie! Vicki from Fappages / Delights Cabaret ;) Ready for the ultimate experience?",
-        chat_resp_cstr: c"Book Vicki ($200) — let's meet up!",
-        chat_reply_crib_cstr: c"Hell yeah! Pulling up to your crib in a minute ;)",
-        chat_reply_club_cstr: c"Awesome! Come grab me right outside Delights Cabaret in Port Gellhorn.",
+        headline_cstr: c"VICKI - 24岁（格尔霍恩港）极致体验！！仅限今晚",
+        subtitle_cstr: c"欢愉歌舞厅  |  $200/小时  |  上门 & 外约  |  已认证",
+        body_cstr: c"~g~[立即预约 - $200] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 雷奥尼达 >> 伴游 >> 格尔霍恩港~s~~n~~n~各位好呀，我是欢愉歌舞厅的 Vicki（@VickiSings）！今晚提前下台，想找点乐子。小麦色阳光肌，火辣狂野，我保证离开钢管后的我比在台上更好玩。~n~~n~~y~价目：~s~$200/小时 | 可以开车去你家，也可以在欢愉歌舞厅门口碰面。~n~~n~~r~拒绝狗血——发短信预约！~s~",
+        chat_opening_cstr: c"嗨，小帅哥！我是 Fappages / 欢愉歌舞厅的 Vicki ;) 准备好迎接极致体验了吗？",
+        chat_resp_cstr: c"预约 Vicki（$200）——咱们见一面！",
+        chat_reply_crib_cstr: c"太棒了！一分钟后我就到你家门口 ;)",
+        chat_reply_club_cstr: c"太好了！来格尔霍恩港欢愉歌舞厅门口接我吧。",
     },
     // [3] Lexi Campbell (Jack of Hearts, Deep Brown/Black, cs_lexy_campbell)
     FappagesAd {
@@ -278,15 +278,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_LEXI,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_DEEP_BROWN, AREO_DEEP_A, 0, ITEM_GENITALS_DEEP_BROWN),
-        headline_cstr: c"FLEXY LEXY - 23 (Crosstown) SUPER FLEXIBLE * PRIVATE SHOW",
-        subtitle_cstr: c"Jack of Hearts  |  $250/hr  |  Verified Pics  |  Available Now",
-        body_cstr: c"~g~[BOOK NOW - $250] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~They call me @FlexyLexy_80085 for a reason ;) Gymnastics background, thigh-high boots, and I love trying every position in the book.~n~~n~~y~RATES:~s~ $250/hr | Available NOW for outcall or Crosstown pickup.~n~~n~~r~TEXT ONLY — SERIOUS INQUIRIES ONLY!~s~",
-        chat_opening_cstr: c"Heyyy ;) Lexi from Fappages! Looking for a little flexibility tonight?",
-        chat_resp_cstr: c"Book Lexi Campbell ($250) — let's meet up!",
-        chat_reply_crib_cstr: c"Yay! Heading straight over to your crib now babe ;)",
-        chat_reply_club_cstr: c"Come scoop me outside Jack of Hearts — I'm already out front!",
+        headline_cstr: c"柔术女神 LEXY - 23岁（克罗斯镇）超高柔韧度 * 私人热舞",
+        subtitle_cstr: c"红心杰克  |  $250/小时  |  实拍认证  |  现在可约",
+        body_cstr: c"~g~[立即预约 - $250] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~大家都叫我 @FlexyLexy_80085 是有原因的 ;) 体操出身、过膝长靴，书上有的姿势我都喜欢解锁一遍。~n~~n~~y~价目：~s~$250/小时 | 现在即可外约上门，或克罗斯镇接送。~n~~n~~r~仅限短信——非诚勿扰！~s~",
+        chat_opening_cstr: c"嗨呀 ;) 我是 Fappages 上的 Lexi！今晚想体验一下什么叫高难度柔韧吗？",
+        chat_resp_cstr: c"预约 Lexi Campbell（$250）——咱们见一面！",
+        chat_reply_crib_cstr: c"耶！宝贝，我现在就直奔你家 ;)",
+        chat_reply_club_cstr: c"来红心杰克门口接我吧——我已经站在外面啦！",
     },
     // [4] Zaria "RI RI" Luckett (Jack of Hearts, Deep Brown/Black, cs_zaria_luckett)
     FappagesAd {
@@ -299,15 +299,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_ZARIA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_DEEP_BROWN, AREO_DEEP_B, 0, ITEM_GENITALS_DEEP_BROWN),
-        headline_cstr: c"ZARIA 'RI RI' - 24 (Crosstown) VIP PRIVATE * NO RUSH",
-        subtitle_cstr: c"Jack of Hearts  |  $225/hr  |  Incall & Outcall  |  New Ad",
-        body_cstr: c"~g~[BOOK NOW - $225] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~Ri Ri here — fresh off the midnight shift at Jack of Hearts and still hyped up. Clean, discreet, smells like vanilla and bad decisions.~n~~n~~y~RATES:~s~ $225/hr | Outcall to your place or pickup in Crosstown.~n~~n~~r~DISCREET GENTLEMEN ONLY — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"What's up babe, it's Ri Ri from Fappages ;) Still looking for company?",
-        chat_resp_cstr: c"Book Zaria ($225) — let's meet up!",
-        chat_reply_crib_cstr: c"Say no more, I'm pulling up to your crib right now ;)",
-        chat_reply_club_cstr: c"Meet me right outside Jack of Hearts and let's ride.",
+        headline_cstr: c"ZARIA 'RI RI' - 24岁（克罗斯镇）VIP 私享 * 绝不催钟",
+        subtitle_cstr: c"红心杰克  |  $225/小时  |  上门 & 外约  |  新晋广告",
+        body_cstr: c"~g~[立即预约 - $225] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~我是 Ri Ri——刚下红心杰克午夜场，兴致正高。干净、保密，浑身散发着香草和危险诱惑的气息。~n~~n~~y~价目：~s~$225/小时 | 可外约到你家，或克罗斯镇接送。~n~~n~~r~仅限低调绅士——发短信预约。~s~",
+        chat_opening_cstr: c"怎么说，宝贝，我是 Fappages 上的 Ri Ri ;) 还在找人作伴吗？",
+        chat_resp_cstr: c"预约 Zaria（$225）——咱们见一面！",
+        chat_reply_crib_cstr: c"懂了，我现在就杀去你家 ;)",
+        chat_reply_club_cstr: c"来红心杰克门口接我，咱们兜风去。",
     },
     // [5] Vanessa (Jack of Hearts, Olive/Latina, cs_vanessa)
     FappagesAd {
@@ -320,15 +320,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_VANESSA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_OLIVE_LATINA, AREO_WARM, 0, ITEM_GENITALS_OLIVE_LATINA),
-        headline_cstr: c"SPICY LATINA VANESSA - 23 (Crosstown) 100% REAL * HOT",
-        subtitle_cstr: c"Jack of Hearts  |  $225/hr  |  Latina  |  Available Now",
-        body_cstr: c"~g~[BOOK NOW - $225] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~Hola papi ;) Vanessa here — Vice City born and raised, tight minidress, high heels, and all natural curves. Zero attitude, 100% girlfriend vibe.~n~~n~~y~RATES:~s~ $225/hr | Text me your spot or scoop me by Jack of Hearts.~n~~n~~r~NO BLOCKED CALLS — TEXT ONLY!~s~",
-        chat_opening_cstr: c"Hola papi ;) Vanessa from Fappages! Want me to come keep you warm?",
-        chat_resp_cstr: c"Book Vanessa ($225) — let's meet up!",
-        chat_reply_crib_cstr: c"Si papi ;) Heading straight to your place right now!",
-        chat_reply_club_cstr: c"Come pick me up outside Jack of Hearts papi ;)",
+        headline_cstr: c"火辣拉丁甜心 VANESSA - 23岁（克罗斯镇）100%真人 * 热辣",
+        subtitle_cstr: c"红心杰克  |  $225/小时  |  拉丁风情  |  现在可约",
+        body_cstr: c"~g~[立即预约 - $225] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~嗨，帅哥 ;) 我是 Vanessa——土生土长的罪恶都市女孩，紧身迷你裙、高跟鞋，纯天然曲线。零架子，100% 恋爱般女友体验。~n~~n~~y~价目：~s~$225/小时 | 把地址发给我，或来红心杰克旁接我。~n~~n~~r~拒接匿名来电——仅限短信！~s~",
+        chat_opening_cstr: c"嗨，帅哥 ;) 我是 Fappages 上的 Vanessa！想让我过去给你暖暖身子吗？",
+        chat_resp_cstr: c"预约 Vanessa（$225）——咱们见一面！",
+        chat_reply_crib_cstr: c"好嘞，帅哥 ;) 我现在就直奔你家！",
+        chat_reply_club_cstr: c"帅哥，来红心杰克门口接我吧 ;)",
     },
     // [6] Jada Watts (Jack of Hearts, Deep Brown/Black, cs_jada_watts)
     FappagesAd {
@@ -341,15 +341,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_JADA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_DEEP_BROWN, AREO_DEEP_A, 0, ITEM_GENITALS_DEEP_BROWN),
-        headline_cstr: c"JADA WATTS - 22 (Crosstown) YOUNG & WILD * LATE NIGHT",
-        subtitle_cstr: c"Jack of Hearts  |  $200/hr  |  Outcall / Pickup  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $200] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~New to Fappages! Jada from Jack of Hearts — energetic, playful, and always down for a good time after my shift.~n~~n~~y~RATES:~s~ $200/hr | Outcall right to your house or Crosstown pickup.~n~~n~~r~BE RESPECTFUL — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey! Jada from Fappages ;) You up for some late night fun?",
-        chat_resp_cstr: c"Book Jada Watts ($200) — let's meet up!",
-        chat_reply_crib_cstr: c"On my way over to your crib now! See you in a sec ;)",
-        chat_reply_club_cstr: c"I'm right outside Jack of Hearts — come scoop me!",
+        headline_cstr: c"JADA WATTS - 22岁（克罗斯镇）青春野性 * 深夜可约",
+        subtitle_cstr: c"红心杰克  |  $200/小时  |  外约 / 接送  |  已认证",
+        body_cstr: c"~g~[立即预约 - $200] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~初来 Fappages！我是红心杰克的 Jada——活力满满、爱玩爱闹，下班后随时奉陪到底。~n~~n~~y~价目：~s~$200/小时 | 直接上门到你家，或克罗斯镇接送。~n~~n~~r~请彼此尊重——发短信预约。~s~",
+        chat_opening_cstr: c"嗨！我是 Fappages 上的 Jada ;) 今晚想找点深夜乐子吗？",
+        chat_resp_cstr: c"预约 Jada Watts（$200）——咱们见一面！",
+        chat_reply_crib_cstr: c"正往你家赶呢！一会儿见 ;)",
+        chat_reply_club_cstr: c"我就在红心杰克外面——快来接我！",
     },
     // [7] Malena (Jack of Hearts — Fair/Asian stage dancer, hc_stripper_joh_head_fr1_asi_005_m)
     FappagesAd {
@@ -362,15 +362,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_MALENA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_FAIR_ASIAN, AREO_WARM, 0, ITEM_GENITALS_FAIR_ASIAN),
-        headline_cstr: c"EXOTIC ASIAN BEAUTY MALENA - 23 (Crosstown) VIP DOLL",
-        subtitle_cstr: c"Jack of Hearts  |  $275/hr  |  Petite & Sweet  |  Text Only",
-        body_cstr: c"~g~[BOOK NOW - $275] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> CROSSTOWN~s~~n~~n~Silky skin, petite body, and unforgettable private dances. Off the Jack of Hearts main stage tonight for select VIP guests only.~n~~n~~y~RATES:~s~ $275/hr | Outcall or Crosstown pickup.~n~~n~~r~100% REAL — TEXT ONLY, NO GAMES.~s~",
-        chat_opening_cstr: c"Hi sweetie ;) Malena from Fappages! Ready for a VIP private session?",
-        chat_resp_cstr: c"Book Malena ($275) — let's meet up!",
-        chat_reply_crib_cstr: c"Heading over to your place now sweetie ;)",
-        chat_reply_club_cstr: c"Come pick me up outside Jack of Hearts — waiting for you!",
+        headline_cstr: c"异域亚裔美人 MALENA - 23岁（克罗斯镇）VIP 甜心",
+        subtitle_cstr: c"红心杰克  |  $275/小时  |  娇小甜美  |  仅限短信",
+        body_cstr: c"~g~[立即预约 - $275] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 克罗斯镇~s~~n~~n~丝滑肌肤、娇小玲珑，令人难忘的私人热舞。今晚离开红心杰克主舞台，仅接少数尊贵 VIP 客人。~n~~n~~y~价目：~s~$275/小时 | 支持上门或克罗斯镇接送。~n~~n~~r~100% 真人——仅限短信，拒绝敷衍。~s~",
+        chat_opening_cstr: c"嗨，亲爱的 ;) 我是 Fappages 上的 Malena！准备好享受 VIP 私人时光了吗？",
+        chat_resp_cstr: c"预约 Malena（$275）——咱们见一面！",
+        chat_reply_crib_cstr: c"亲爱的，我现在就去你那儿 ;)",
+        chat_reply_club_cstr: c"来红心杰克门口接我吧——在等你呢！",
     },
     // [8] Nicole (Delights Cabaret — Light Caucasian stage dancer, hc_stripper_delights_head_fr1_cau_000)
     FappagesAd {
@@ -383,15 +383,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_NICOLE,
         badge_tex_id: TEX_CONTACT_NICOLE,
         pickup_pos: CLUB_DELIGHTS_POS,
-        pickup_area_name: "Delights Cabaret in Port Gellhorn",
+        pickup_area_name: "格尔霍恩港欢愉歌舞厅",
         nude_profile: FemaleNudeProfile::stripper(NIP_LIGHT_CAU, AREO_VICKI, 0, ITEM_GENITALS_LIGHT_CAU),
-        headline_cstr: c"NICOLE - 25 (Port Gellhorn) GIRL NEXT DOOR * AFTER HOURS",
-        subtitle_cstr: c"Delights Cabaret  |  $180/hr  |  Best Deal  |  Available Now",
-        body_cstr: c"~g~[BOOK NOW - $180] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES LEONIDA >> ESCORTS >> PORT GELLHORN~s~~n~~n~Sweet face, naughty mind ;) Dancer at Delights Cabaret looking to unwind with a cool guy tonight. Best rates in Leonida and zero clock-watching.~n~~n~~y~RATES:~s~ $180/hr | Outcall to your crib or meet me at Delights.~n~~n~~r~TEXT ONLY — SERIOUS GUYS ONLY!~s~",
-        chat_opening_cstr: c"Hey! Nicole from Fappages ;) Saw you clicked my ad — wanna hang out?",
-        chat_resp_cstr: c"Book Nicole ($180) — let's meet up!",
-        chat_reply_crib_cstr: c"On my way to your place now! See you in a few ;)",
-        chat_reply_club_cstr: c"Come grab me outside Delights Cabaret in Port Gellhorn!",
+        headline_cstr: c"NICOLE - 25岁（格尔霍恩港）邻家女孩 * 下班私约",
+        subtitle_cstr: c"欢愉歌舞厅  |  $180/小时  |  超高性价比  |  现在可约",
+        body_cstr: c"~g~[立即预约 - $180] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 雷奥尼达 >> 伴游 >> 格尔霍恩港~s~~n~~n~甜美长相，狂野内心 ;) 欢愉歌舞厅舞娘，今晚想找个投缘的帅哥放松一下。全雷奥尼达最实在的价格，绝不盯表催人。~n~~n~~y~价目：~s~$180/小时 | 可上门到你家，或到欢愉歌舞厅碰面。~n~~n~~r~仅限短信——只接靠谱帅哥！~s~",
+        chat_opening_cstr: c"嗨！我是 Fappages 上的 Nicole ;) 看到你点开我广告了——想约吗？",
+        chat_resp_cstr: c"预约 Nicole（$180）——咱们见一面！",
+        chat_reply_crib_cstr: c"我现在就去你家！马上见 ;)",
+        chat_reply_club_cstr: c"来格尔霍恩港欢愉歌舞厅外面接我吧！",
     },
     // [9] Serena (NINE1NINE — Olive/Latina stage dancer, hc_stripper_nine1nine_head_fr1_lat_007)
     FappagesAd {
@@ -404,15 +404,15 @@ pub const FAPPAGES_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: PORTRAIT_SERENA,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_NINE1NINE_POS,
-        pickup_area_name: "NINE1NINE in Downtown Vice City",
+        pickup_area_name: "罪恶都市市中心 NINE1NINE 俱乐部",
         nude_profile: FemaleNudeProfile::stripper(NIP_OLIVE_LATINA, AREO_WARM, 0, ITEM_GENITALS_OLIVE_LATINA),
-        headline_cstr: c"NINE1NINE VIP MODEL SERENA - 24 (Downtown) LUXURY ESCORT",
-        subtitle_cstr: c"NINE1NINE  |  $350/hr  |  Downtown VIP  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $350] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> ESCORTS >> DOWNTOWN~s~~n~~n~Downtown's finest from NINE1NINE. High-end Latina stunner for gentlemen who appreciate class in public and absolute filth behind closed doors.~n~~n~~y~DONATION:~s~ $350/hr | Private outcall OR Downtown pickup at NINE1NINE.~n~~n~~r~HIGH ROLLERS ONLY — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey babe ;) Serena from NINE1NINE / Fappages. Ready for a luxury night?",
-        chat_resp_cstr: c"Book Serena ($350) — let's meet up!",
-        chat_reply_crib_cstr: c"My driver is dropping me at your place now babe ;)",
-        chat_reply_club_cstr: c"Pull up outside NINE1NINE Downtown — I'll step right out.",
+        headline_cstr: c"NINE1NINE 顶级超模 SERENA - 24岁（市中心）奢华伴游",
+        subtitle_cstr: c"NINE1NINE  |  $350/小时  |  市中心 VIP  |  已认证",
+        body_cstr: c"~g~[立即预约 - $350] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 伴游 >> 市中心~s~~n~~n~市中心 NINE1NINE 的顶级尤物。高端拉丁美人，专为懂行绅士而来——人前优雅迷人，门后彻底放纵。~n~~n~~y~费用：~s~$350/小时 | 私人上门，或到市中心 NINE1NINE 门口接送。~n~~n~~r~仅限高端玩家——发短信预约。~s~",
+        chat_opening_cstr: c"嗨，宝贝 ;) 我是 NINE1NINE / Fappages 的 Serena。准备好度过一个奢华之夜了吗？",
+        chat_resp_cstr: c"预约 Serena（$350）——咱们见一面！",
+        chat_reply_crib_cstr: c"宝贝，我司机正送我去你家呢 ;)",
+        chat_reply_club_cstr: c"把车停在市中心 NINE1NINE 门口——我马上出来。",
     },
 ];
 
@@ -444,15 +444,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_MARIO,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_NINE1NINE_POS,
-        pickup_area_name: "NINE1NINE in Downtown Vice City",
+        pickup_area_name: "罪恶都市市中心 NINE1NINE 俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"*** MARIO THE DANCER *** NINE1NINE HEADLINER - LATINO STUD",
-        subtitle_cstr: c"NINE1NINE  |  $250/hr  |  Incall & Outcall  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $250] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> DOWNTOWN~s~~n~~n~Vice City's #1 Latino stage dancer from NINE1NINE. Private lap dances, strong hands, and all-night stamina for ladies who know what they want.~n~~n~~y~DONATION:~s~ $250/hr | Private outcall to your crib OR Downtown pickup outside NINE1NINE.~n~~n~~r~LADIES ONLY — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hola mami ;) Mario from NINE1NINE / Fappages. Want a private show tonight?",
-        chat_resp_cstr: c"Book Mario ($250) — come over!",
-        chat_reply_crib_cstr: c"Grabbing my jacket now mami — walking right up to your place ;)",
-        chat_reply_club_cstr: c"Pull up outside NINE1NINE Downtown — I'll hop right in.",
+        headline_cstr: c"*** 舞王 MARIO *** NINE1NINE 压轴男星 - 拉丁型男",
+        subtitle_cstr: c"NINE1NINE  |  $250/小时  |  上门 & 外约  |  已认证",
+        body_cstr: c"~g~[立即预约 - $250] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 市中心~s~~n~~n~罪恶都市 NINE1NINE 头号拉丁男舞者。私密膝上舞、强壮臂弯、彻夜持久，献给清楚自己要什么的女士。~n~~n~~y~费用：~s~$250/小时 | 私人上门到你家，或到市中心 NINE1NINE 门口接我。~n~~n~~r~仅限女士——发短信预约。~s~",
+        chat_opening_cstr: c"嗨，美人 ;) 我是 NINE1NINE / Fappages 的 Mario。今晚想看场私人表演吗？",
+        chat_resp_cstr: c"预约 Mario（$250）——过来吧！",
+        chat_reply_crib_cstr: c"拿上外套就出发，美人——正往你家走呢 ;)",
+        chat_reply_club_cstr: c"把车停在市中心 NINE1NINE 外面——我直接上车。",
     },
     // [1] Lance — `cs_lance_the_dancer` (`mr1_cau`, canonical male stripper)
     FappagesAd {
@@ -465,15 +465,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_LANCE,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_NINE1NINE_POS,
-        pickup_area_name: "NINE1NINE in Downtown Vice City",
+        pickup_area_name: "罪恶都市市中心 NINE1NINE 俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"LANCE - 27 (Downtown) MALE STRIPPER & PRIVATE ENTERTAINER",
-        subtitle_cstr: c"NINE1NINE  |  $225/hr  |  Outcall / Pickup  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $225] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> DOWNTOWN~s~~n~~n~VIP male dancer off shift from NINE1NINE. Built, attentive, and down for private house calls anywhere in Leonida.~n~~n~~y~DONATION:~s~ $225/hr | Straight to your place OR scoop me at NINE1NINE.~n~~n~~r~SERIOUS INQUIRIES — TEXT ONLY.~s~",
-        chat_opening_cstr: c"Hey gorgeous ;) Lance from Fappages. Ready to unwind after my set?",
-        chat_resp_cstr: c"Book Lance ($225) — let's meet up!",
-        chat_reply_crib_cstr: c"On my way to your door right now babe ;)",
-        chat_reply_club_cstr: c"I'm out front of NINE1NINE — pull up whenever you're ready.",
+        headline_cstr: c"LANCE - 27岁（市中心）猛男舞者 & 私人伴游",
+        subtitle_cstr: c"NINE1NINE  |  $225/小时  |  外约 / 接送  |  已认证",
+        body_cstr: c"~g~[立即预约 - $225] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 市中心~s~~n~~n~刚从 NINE1NINE 下班的 VIP 男舞者。身材健硕、细心体贴，全雷奥尼达皆可私约上门。~n~~n~~y~费用：~s~$225/小时 | 直接去你家，或来 NINE1NINE 接我。~n~~n~~r~非诚勿扰——仅限短信。~s~",
+        chat_opening_cstr: c"嗨，美人 ;) 我是 Fappages 上的 Lance。我刚下台，想一起放松一下吗？",
+        chat_resp_cstr: c"预约 Lance（$225）——咱们见一面！",
+        chat_reply_crib_cstr: c"宝贝，我现在就往你家门口赶 ;)",
+        chat_reply_club_cstr: c"我就在 NINE1NINE 门口——你随时开过来就行。",
     },
     // [2] Lucky — `cs_lucky_the_dancer` (`mr1_lat`, 5 outfits, canonical male stripper)
     FappagesAd {
@@ -486,15 +486,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_LUCKY,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_DELIGHTS_POS,
-        pickup_area_name: "Delights Cabaret in Port Gellhorn",
+        pickup_area_name: "格尔霍恩港欢愉歌舞厅",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"LUCKY - 25 (Port Gellhorn) DELIGHTS MALE DANCER - NO RUSH",
-        subtitle_cstr: c"Delights Cabaret  |  $200/hr  |  Incall & Outcall  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $200] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> PORT GELLHORN~s~~n~~n~They call me Lucky for a reason ;) Main-stage dancer from Delights Cabaret. Slow hands, zero rush, and guaranteed to leave you breathless.~n~~n~~y~DONATION:~s~ $200/hr | Outcall to your crib OR Delights pickup.~n~~n~~r~100% REAL — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey mamacita ;) Lucky from Delights / Fappages. Ready to get lucky?",
-        chat_resp_cstr: c"Book Lucky ($200) — let's hang out!",
-        chat_reply_crib_cstr: c"Heading right over to your place now ;)",
-        chat_reply_club_cstr: c"Meet me outside Delights Cabaret — I'm already out front.",
+        headline_cstr: c"LUCKY - 25岁（格尔霍恩港）欢愉歌舞厅男舞者 - 绝不催钟",
+        subtitle_cstr: c"欢愉歌舞厅  |  $200/小时  |  上门 & 外约  |  已认证",
+        body_cstr: c"~g~[立即预约 - $200] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 格尔霍恩港~s~~n~~n~他们叫我 Lucky 是有道理的 ;) 欢愉歌舞厅主舞台男舞者。温柔手法、从不催促，保证让你意乱情迷。~n~~n~~y~费用：~s~$200/小时 | 外约上门到你家，或到欢愉歌舞厅接我。~n~~n~~r~100% 真人——发短信预约。~s~",
+        chat_opening_cstr: c"嗨，性感美人 ;) 我是欢愉歌舞厅 / Fappages 的 Lucky。准备好交好运了吗？",
+        chat_resp_cstr: c"预约 Lucky（$200）——一起玩吧！",
+        chat_reply_crib_cstr: c"我现在就直奔你家 ;)",
+        chat_reply_club_cstr: c"来欢愉歌舞厅门口找我——我已经站在外面了。",
     },
     // [3] Andre — `cs_hotel_playboy` (`mr1_asi`, 5 outfits)
     FappagesAd {
@@ -507,15 +507,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_ANDRE,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_SHORE_CLUB_POS,
-        pickup_area_name: "Shore Club in Vice City",
+        pickup_area_name: "罪恶都市海岸俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"ANDRE - 28 (Shore Club) LUXURY HOTEL PLAYBOY & ESCORT",
-        subtitle_cstr: c"Shore Club  |  $300/hr  |  VIP Companion  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $300] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> SHORE CLUB~s~~n~~n~Upscale Vice Beach playboy & VIP companion. Smooth talker in public, completely devoted to your pleasure in private.~n~~n~~y~DONATION:~s~ $300/hr | Private outcall OR Shore Club pickup.~n~~n~~r~DISCREET LADIES ONLY — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey beautiful ;) Andre from Shore Club / Fappages. Looking for a VIP night?",
-        chat_resp_cstr: c"Book Andre ($300) — come spend the night!",
-        chat_reply_crib_cstr: c"On my way to your place now — leave the door unlocked ;)",
-        chat_reply_club_cstr: c"Pull up outside Shore Club — I'll step straight out.",
+        headline_cstr: c"ANDRE - 28岁（海岸俱乐部）奢华酒店花花公子 & 伴游",
+        subtitle_cstr: c"海岸俱乐部  |  $300/小时  |  VIP 伴游  |  已认证",
+        body_cstr: c"~g~[立即预约 - $300] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 海岸俱乐部~s~~n~~n~罪恶海滩高端花花公子与 VIP 伴游。人前风趣迷人，私下全心全意取悦你。~n~~n~~y~费用：~s~$300/小时 | 私人上门，或到海岸俱乐部接我。~n~~n~~r~仅限低调女士——发短信预约。~s~",
+        chat_opening_cstr: c"嗨，大美女 ;) 我是海岸俱乐部 / Fappages 的 Andre。想度过一个 VIP 之夜吗？",
+        chat_resp_cstr: c"预约 Andre（$300）——今晚来陪我！",
+        chat_reply_crib_cstr: c"正往你家走呢——门别锁哦 ;)",
+        chat_reply_club_cstr: c"把车开到海岸俱乐部门口——我直接走出来。",
     },
     // [4] John — `cs_naked_john` (`mr1_cau`, built-in `0xF0B4_20A0` male genitals)
     FappagesAd {
@@ -528,15 +528,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_JOHN,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_DELIGHTS_POS,
-        pickup_area_name: "Delights Cabaret in Port Gellhorn",
+        pickup_area_name: "格尔霍恩港欢愉歌舞厅",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"WILD JOHN - 29 (Port Gellhorn) EXHIBITIONIST & FULL SERVICE",
-        subtitle_cstr: c"Delights Cabaret  |  $150/hr  |  Outcall / Pickup  |  New Ad",
-        body_cstr: c"~g~[BOOK NOW - $150] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> PORT GELLHORN~s~~n~~n~No shyness, no limits. Ready to drop everything the second I walk through your door.~n~~n~~y~DONATION:~s~ $150/hr | Direct to your crib OR Delights pickup.~n~~n~~r~TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey ;) John from Fappages. You ready for zero clothes and zero limits?",
-        chat_resp_cstr: c"Book John ($150) — get over here!",
-        chat_reply_crib_cstr: c"Already walking up to your place ;)",
-        chat_reply_club_cstr: c"I'm waiting outside Delights Cabaret — scoop me up.",
+        headline_cstr: c"狂野 JOHN - 29岁（格尔霍恩港）豪放奔放 & 全套服务",
+        subtitle_cstr: c"欢愉歌舞厅  |  $150/小时  |  外约 / 接送  |  新晋广告",
+        body_cstr: c"~g~[立即预约 - $150] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 格尔霍恩港~s~~n~~n~绝不害羞，毫无底线。一踏进你家门就能立刻为你卸下所有伪装。~n~~n~~y~费用：~s~$150/小时 | 直奔你家，或到欢愉歌舞厅接我。~n~~n~~r~发短信预约。~s~",
+        chat_opening_cstr: c"嗨 ;) 我是 Fappages 上的 John。准备好零衣物、零底线的夜晚了吗？",
+        chat_resp_cstr: c"预约 John（$150）——赶紧过来！",
+        chat_reply_crib_cstr: c"已经在往你家走了 ;)",
+        chat_reply_club_cstr: c"我在欢愉歌舞厅外面等你——来接我吧。",
     },
     // [5] Giorgio — `cs_giorgio_gallo` (`mr1_cau`, 22 outfits, built-in `0xF0B4_20A0` male genitals)
     FappagesAd {
@@ -549,15 +549,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_GIORGIO,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_SHORE_CLUB_POS,
-        pickup_area_name: "Shore Club in Vice City",
+        pickup_area_name: "罪恶都市海岸俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"GIORGIO - 31 (Shore Club) ITALIAN CHARMER - PASSIONATE NIGHTS",
-        subtitle_cstr: c"Shore Club  |  $275/hr  |  Incall & Outcall  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $275] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> SHORE CLUB~s~~n~~n~Old-school Italian charm with a filthy streak. I love taking my time and making sure you finish first.~n~~n~~y~DONATION:~s~ $275/hr | Outcall to your place OR Shore Club pickup.~n~~n~~r~TEXT ONLY.~s~",
-        chat_opening_cstr: c"Ciao bella ;) Giorgio from Fappages. Ready to be treated right?",
-        chat_resp_cstr: c"Book Giorgio ($275) — come over!",
-        chat_reply_crib_cstr: c"On my way to your door right now bella ;)",
-        chat_reply_club_cstr: c"Waiting right outside Shore Club for you.",
+        headline_cstr: c"GIORGIO - 31岁（海岸俱乐部）意式情圣 - 激情之夜",
+        subtitle_cstr: c"海岸俱乐部  |  $275/小时  |  上门 & 外约  |  已认证",
+        body_cstr: c"~g~[立即预约 - $275] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 海岸俱乐部~s~~n~~n~复古意式浪漫里藏着骨子里的坏。我喜欢慢慢享受，并保证先让你尽兴。~n~~n~~y~费用：~s~$275/小时 | 外约上门到你家，或到海岸俱乐部接我。~n~~n~~r~仅限短信。~s~",
+        chat_opening_cstr: c"你好呀，美人 ;) 我是 Fappages 上的 Giorgio。准备好被好好宠爱了吗？",
+        chat_resp_cstr: c"预约 Giorgio（$275）——过来吧！",
+        chat_reply_crib_cstr: c"美人，我现在就往你家门口走 ;)",
+        chat_reply_club_cstr: c"就在海岸俱乐部门口等你。",
     },
     // [6] Omar — `cs_omar_dawoud` (`mr1_tan`, 10 outfits, built-in `0x1D30_F999` male genitals)
     FappagesAd {
@@ -570,15 +570,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_OMAR,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_NINE1NINE_POS,
-        pickup_area_name: "NINE1NINE in Downtown Vice City",
+        pickup_area_name: "罪恶都市市中心 NINE1NINE 俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"OMAR - 28 (Downtown) TALL, DARK & HANDSOME VIP ESCORT",
-        subtitle_cstr: c"NINE1NINE  |  $240/hr  |  Outcall / Pickup  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $240] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> DOWNTOWN~s~~n~~n~Tall, charismatic, and always down for late-night Downtown calls. No drama, pure chemistry.~n~~n~~y~DONATION:~s~ $240/hr | Outcall to your crib OR NINE1NINE pickup.~n~~n~~r~DISCREET — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey gorgeous ;) Omar from Fappages. Free for a private night?",
-        chat_resp_cstr: c"Book Omar ($240) — let's link up!",
-        chat_reply_crib_cstr: c"Heading over to your crib now ;)",
-        chat_reply_club_cstr: c"Come grab me outside NINE1NINE Downtown.",
+        headline_cstr: c"OMAR - 28岁（市中心）高大深邃型男 VIP 伴游",
+        subtitle_cstr: c"NINE1NINE  |  $240/小时  |  外约 / 接送  |  已认证",
+        body_cstr: c"~g~[立即预约 - $240] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 市中心~s~~n~~n~身材高挑、魅力十足，市中心深夜随叫随到。零狗血，只有纯粹的荷尔蒙碰撞。~n~~n~~y~费用：~s~$240/小时 | 外约上门到你家，或到 NINE1NINE 接我。~n~~n~~r~绝对保密——发短信预约。~s~",
+        chat_opening_cstr: c"嗨，美人 ;) 我是 Fappages 上的 Omar。今晚有空来场私密之夜吗？",
+        chat_resp_cstr: c"预约 Omar（$240）——咱们碰个面！",
+        chat_reply_crib_cstr: c"我现在就往你家赶 ;)",
+        chat_reply_club_cstr: c"来市中心 NINE1NINE 门口接我吧。",
     },
     // [7] Juicy — `cs_sweat_juicy` (`mr1_cau`, 5 outfits, built-in `0xF0B4_20A0` male genitals)
     FappagesAd {
@@ -591,15 +591,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_JUICY,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"SWEAT JUICY - 26 (Crosstown) ALL NIGHT PARTY BOY",
-        subtitle_cstr: c"The Jack of Hearts  |  $175/hr  |  Outcall / Pickup  |  New Ad",
-        body_cstr: c"~g~[BOOK NOW - $175] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> CROSSTOWN~s~~n~~n~High energy, zero inhibitions, and ready to go all night. Catch me outside Jack of Hearts or invite me straight to your place.~n~~n~~y~DONATION:~s~ $175/hr | Crosstown pickup OR outcall.~n~~n~~r~TEXT ONLY.~s~",
-        chat_opening_cstr: c"Yo sexy ;) Juicy from Fappages. Ready to turn up tonight?",
-        chat_resp_cstr: c"Book Juicy ($175) — come through!",
-        chat_reply_crib_cstr: c"Pulling up to your crib right now ;)",
-        chat_reply_club_cstr: c"I'm outside Jack of Hearts Crosstown — swing by.",
+        headline_cstr: c"SWEAT JUICY - 26岁（克罗斯镇）通宵派对型男",
+        subtitle_cstr: c"红心杰克  |  $175/小时  |  外约 / 接送  |  新晋广告",
+        body_cstr: c"~g~[立即预约 - $175] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 克罗斯镇~s~~n~~n~精力充沛、毫无顾忌，随时陪你嗨到天亮。到红心杰克外面接我，或直接邀我去你家。~n~~n~~y~费用：~s~$175/小时 | 克罗斯镇接送或上门外约。~n~~n~~r~仅限短信。~s~",
+        chat_opening_cstr: c"哟，性感美人 ;) 我是 Fappages 上的 Juicy。今晚准备好嗨起来了吗？",
+        chat_resp_cstr: c"预约 Juicy（$175）——快过来！",
+        chat_reply_crib_cstr: c"这就直奔你家去 ;)",
+        chat_reply_club_cstr: c"我在克罗斯镇红心杰克外面——顺路过来接我。",
     },
     // [8] TipDollaz — `cs_dj_tipdollaz` (`mr1_afr`, 8 outfits)
     FappagesAd {
@@ -612,15 +612,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_TIPDOLLAZ,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "克罗斯镇红心杰克俱乐部",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"DJ TIPDOLLAZ - 29 (Crosstown) VIP AFTERHOURS COMPANION",
-        subtitle_cstr: c"The Jack of Hearts  |  $325/hr  |  VIP Afterhours  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $325] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> CROSSTOWN~s~~n~~n~Club DJ & VIP afterhours specialist. When the booth shuts down, the real party starts at your place.~n~~n~~y~DONATION:~s~ $325/hr | Private outcall OR Jack of Hearts pickup.~n~~n~~r~VIP ONLY — TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"What's good shawty ;) TipDollaz from Jack of Hearts. Ready for afterhours?",
-        chat_resp_cstr: c"Book TipDollaz ($325) — slide through!",
-        chat_reply_crib_cstr: c"Leaving the booth now — headed straight to your crib ;)",
-        chat_reply_club_cstr: c"Scoop me outside Jack of Hearts Crosstown.",
+        headline_cstr: c"DJ TIPDOLLAZ - 29岁（克罗斯镇）VIP 午夜狂欢伴游",
+        subtitle_cstr: c"红心杰克  |  $325/小时  |  VIP 深夜专场  |  已认证",
+        body_cstr: c"~g~[立即预约 - $325] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 克罗斯镇~s~~n~~n~俱乐部 DJ 兼 VIP 午夜专场达人。打碟台一关灯，真正的派对就在你家开场。~n~~n~~y~费用：~s~$325/小时 | 私人上门，或到红心杰克接我。~n~~n~~r~仅限 VIP——发短信预约。~s~",
+        chat_opening_cstr: c"怎么说，辣妹 ;) 我是红心杰克的 TipDollaz。准备好深夜加场了吗？",
+        chat_resp_cstr: c"预约 TipDollaz（$325）——过来吧！",
+        chat_reply_crib_cstr: c"刚下打碟台——现在直奔你家 ;)",
+        chat_reply_club_cstr: c"来克罗斯镇红心杰克外面接我吧。",
     },
     // [9] Rocco — `cs_delights_bouncer` (`mr1_cau`, 2 outfits)
     FappagesAd {
@@ -633,15 +633,15 @@ pub const FAPPAGES_MALE_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_ROCCO,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: CLUB_DELIGHTS_POS,
-        pickup_area_name: "Delights Cabaret in Port Gellhorn",
+        pickup_area_name: "格尔霍恩港欢愉歌舞厅",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"ROCCO - 33 (Port Gellhorn) BIG CLUB BOUNCER - ROUGH & READY",
-        subtitle_cstr: c"Delights Cabaret  |  $180/hr  |  Outcall / Pickup  |  Verified",
-        body_cstr: c"~g~[BOOK NOW - $180] Press ~INPUT_CELLPHONE_SELECT~ (X / A / Enter) to Text & Book!~s~~n~~n~~b~FAPPAGES VICE CITY >> MEN >> PORT GELLHORN~s~~n~~n~6'3\" Delights Cabaret head bouncer off the clock. Strong enough to pick you up against any wall.~n~~n~~y~DONATION:~s~ $180/hr | Outcall to your crib OR Delights pickup.~n~~n~~r~TEXT TO BOOK.~s~",
-        chat_opening_cstr: c"Hey ;) Rocco from Delights. Shift just ended — want some big company?",
-        chat_resp_cstr: c"Book Rocco ($180) — come over!",
-        chat_reply_crib_cstr: c"Headed right up to your place now ;)",
-        chat_reply_club_cstr: c"I'm out front of Delights Cabaret — pull up.",
+        headline_cstr: c"ROCCO - 33岁（格尔霍恩港）俱乐部壮汉保镖 - 粗犷随时待命",
+        subtitle_cstr: c"欢愉歌舞厅  |  $180/小时  |  外约 / 接送  |  已认证",
+        body_cstr: c"~g~[立即预约 - $180] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 发短信预约！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 男伴游 >> 格尔霍恩港~s~~n~~n~身高 1米9 的欢愉歌舞厅头号保镖下班了。力气大到能把你轻松抱起抵在任何墙上。~n~~n~~y~费用：~s~$180/小时 | 外约上门到你家，或到欢愉歌舞厅接我。~n~~n~~r~发短信预约。~s~",
+        chat_opening_cstr: c"嗨 ;) 我是欢愉歌舞厅的 Rocco。刚下班——想要个魁梧大块头作伴吗？",
+        chat_resp_cstr: c"预约 Rocco（$180）——过来吧！",
+        chat_reply_crib_cstr: c"我现在就往你家上楼去 ;)",
+        chat_reply_club_cstr: c"我就在欢愉歌舞厅门口——把车开过来吧。",
     },
 ];
 
@@ -675,11 +675,11 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_CONTACT_LUCIA_AVATAR,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your Crosstown Apartment",
+        pickup_area_name: "你的克罗斯镇公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"YOUR AD IS LIVE — LUCIA'S INCALL LISTING (STANDARD $250-$450)",
-        subtitle_cstr: c"ONLINE  |  Apartment Pole, Lap Dance & VIP  |  Press A to Manage",
-        body_cstr: c"~g~[MANAGE LISTING] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Change Rates or Pause Ad!~s~~n~~n~~b~FAPPAGES VICE CITY >> MY ESCORT LISTING >> INCALL~s~~n~~n~Your private incall ad is currently ~g~ONLINE~s~. Scroll down to view 9 verified male clients requesting private apartment pole shows (with live 3D cash tips!), private couch lap dances, and full VIP sessions.~n~~n~~y~HOW IT WORKS:~s~ Open any client request below, accept him on WhatUp!, let him walk into your apartment, then hit your stripper pole, couch, or bed to earn real cash!",
+        headline_cstr: c"你的广告已上线 — 露西娅上门服务挂牌（标准 $250-$450）",
+        subtitle_cstr: c"在线  |  公寓钢管舞、膝上舞与 VIP  |  按空格 / Enter 管理",
+        body_cstr: c"~g~[管理挂牌] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 调整价位或暂停广告！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 我的伴游挂牌 >> 上门服务~s~~n~~n~你的私人上门服务广告目前已~g~上线~s~。向下滚动查看 9 位已认证男性客户的预约请求，涵盖公寓私人钢管舞（现场撒现金小费！）、私人沙发膝上舞以及全套 VIP 服务。~n~~n~~y~接单流程：~s~点开下方任意客户预约，在 WhatUp! 接受订单，让他走进你的公寓，随后在钢管、沙发或床上提供服务即可赚取真金白银！",
         chat_opening_cstr: c"",
         chat_resp_cstr: c"",
         chat_reply_crib_cstr: c"",
@@ -696,15 +696,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_MARIO,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"MATEO (31) — PRIVATE POLE SHOW AT YOUR APT (+$250 + TIPS)",
-        subtitle_cstr: c"Request: Pole Dance  |  Pays +$250 + 3D Cash Tips  |  Ready Now",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$250 + TIPS] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> PRIVATE APARTMENT POLE SHOW~s~~n~~n~Saw your Fappages listing — heard you have a real stripper pole in your Crosstown apartment. Bringing a stack of singles to throw while you work the pole, plus $250 cash for the show (and $250 extra if you're down for VIP after).",
-        chat_opening_cstr: c"Hey Lucia ;) Saw your Fappages ad! Can I come over for a private pole show? Got $250 cash + a stack of tips.",
-        chat_resp_cstr: c"Accept Mateo (+$250 + Tips) — Come to my apartment",
-        chat_reply_crib_cstr: c"Bet ;) Walking up to your apartment door right now — get the pole ready!",
-        chat_reply_club_cstr: c"Say less ;) Head back to your Crosstown apartment and I'll meet you at the door!",
+        headline_cstr: c"MATEO（31岁）— 公寓私人钢管舞（+$250 + 小费）",
+        subtitle_cstr: c"预约项目：钢管舞  |  报酬 +$250 + 现金小费  |  随时可来",
+        body_cstr: c"~g~[接受客户 — 赚取 +$250 + 小费] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓私人钢管舞表演~s~~n~~n~看到你的 Fappages 挂牌了——听说你克罗斯镇的公寓里装了真钢管。我带了一大叠零钞准备在你跳钢管舞时撒给你，外加 $250 演出费（要是结束后你愿意升级 VIP，我再加 $250）。",
+        chat_opening_cstr: c"嗨，露西娅 ;) 看到你的 Fappages 广告了！能去你家看场私人钢管舞吗？带了 $250 现金和一叠小费。",
+        chat_resp_cstr: c"接单 Mateo（+$250 + 小费）——来我公寓吧",
+        chat_reply_crib_cstr: c"爽快 ;) 我现在就往你公寓门口走——把钢管准备好！",
+        chat_reply_club_cstr: c"没问题 ;) 你先回克罗斯镇的公寓，我在门口等你！",
     },
     // [2] Devon — Private Couch Lap Dance ($300 Std / $475 VIP)
     FappagesAd {
@@ -717,15 +717,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_JUICY,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"DEVON (29) — PRIVATE COUCH LAP DANCE (+$300 + UPSELL)",
-        subtitle_cstr: c"Request: Lap Dance  |  Pays +$300 (+$250 VIP Upsell)  |  Verified",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$300] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> PRIVATE APARTMENT LAP DANCE~s~~n~~n~Just got off a long shift in Vice City and don't feel like dealing with crowded clubs. Looking for a private 1-on-1 couch lap dance at your place — $300 cash in hand, and I'll drop another $250 if you want to upgrade to a full VIP session.",
-        chat_opening_cstr: c"Hey gorgeous ;) Saw your Fappages listing. Down to give me a private couch lap dance at your place for $300?",
-        chat_resp_cstr: c"Accept Devon (+$300) — Come to my apartment",
-        chat_reply_crib_cstr: c"Omw up to your apartment right now with the cash ;)",
-        chat_reply_club_cstr: c"Sounds good ;) Head home to your apartment and I'll pull right up.",
+        headline_cstr: c"DEVON（29岁）— 私人沙发膝上舞（+$300 + 加钟升级）",
+        subtitle_cstr: c"预约项目：膝上舞  |  报酬 +$300（+$250 VIP 升级）  |  已认证",
+        body_cstr: c"~g~[接受客户 — 赚取 +$300] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓私人膝上舞~s~~n~~n~刚在罪恶都市加完长班，实在不想去挤嘈杂的夜店。想在你家来一场一对一的私人沙发膝上舞——手头备好 $300 现金，如果你愿意升级成全套 VIP，我再掏 $250。",
+        chat_opening_cstr: c"嗨，大美女 ;) 看到你的 Fappages 挂牌了。愿不愿意去你公寓给我跳场私人沙发膝上舞？$300 现金。",
+        chat_resp_cstr: c"接单 Devon（+$300）——来我公寓吧",
+        chat_reply_crib_cstr: c"正带着现金往你公寓赶呢 ;)",
+        chat_reply_club_cstr: c"好嘞 ;) 你先回公寓，我马上开车到。",
     },
     // [3] Andre — Full VIP Incall ($450 Std / $750 VIP)
     FappagesAd {
@@ -738,15 +738,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_ANDRE,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"ANDRE (28) — HIGH-ROLLER FULL VIP INCALL (+$450 CASH)",
-        subtitle_cstr: c"Request: Full VIP  |  Pays +$450 Cash  |  Discreet & Generous",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$450] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> FULL VIP APARTMENT INCALL~s~~n~~n~In town from Vice Beach looking for a discreet full-service VIP visit at your apartment. Clean, respectful, and paying $450 cash straight up (plus extra tips if you want to warm up on the pole first).",
-        chat_opening_cstr: c"Hey Lucia ;) Andre from Fappages. Free for a discreet Full VIP incall at your apartment? Paying $450 cash.",
-        chat_resp_cstr: c"Accept Andre (+$450) — Come to my apartment",
-        chat_reply_crib_cstr: c"Perfect ;) Heading straight up to your door now.",
-        chat_reply_club_cstr: c"Great — head back to your apartment and I'll meet you right there.",
+        headline_cstr: c"ANDRE（28岁）— 豪客全套 VIP 上门（+$450 现金）",
+        subtitle_cstr: c"预约项目：全套 VIP  |  报酬 +$450 现金  |  低调大方",
+        body_cstr: c"~g~[接受客户 — 赚取 +$450] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓全套 VIP 服务~s~~n~~n~刚从罪恶海滩过来办事，想在你公寓约一次低调的全套 VIP 服务。本人干净有礼，直接给 $450 现金（要是你想先在钢管上热个身，小费另算）。",
+        chat_opening_cstr: c"嗨，露西娅 ;) 我是 Fappages 上的 Andre。有空在你公寓接一单低调的全套 VIP 吗？$450 现金。",
+        chat_resp_cstr: c"接单 Andre（+$450）——来我公寓吧",
+        chat_reply_crib_cstr: c"完美 ;) 我现在就直奔你家门口。",
+        chat_reply_club_cstr: c"太好了——你回公寓去，我们就在那儿碰面。",
     },
     // [4] Luke — Private Pole Show ($275 Std / $425 VIP)
     FappagesAd {
@@ -759,15 +759,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_JOHN,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"LUKE (33) — STRIP SHOW & MAKE IT RAIN (+$275 + TIPS)",
-        subtitle_cstr: c"Request: Pole Dance  |  Pays +$275 + 3D Cash Tips  |  Verified",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$275 + TIPS] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> PRIVATE APARTMENT POLE SHOW~s~~n~~n~Saw your Fappages profile and had to hit you up. Want a private strip & pole show right in your living room — I'm bringing cash to throw while you strip down, plus $275 for the booking.",
-        chat_opening_cstr: c"Hey ;) Luke from Fappages! Any chance you're free for a private pole & strip show at your apartment? $275 + tips.",
-        chat_resp_cstr: c"Accept Luke (+$275 + Tips) — Come to my apartment",
-        chat_reply_crib_cstr: c"Awesome! Coming straight up to your door now ;)",
-        chat_reply_club_cstr: c"Bet! Head to your apartment and I'll meet you right outside.",
+        headline_cstr: c"LUKE（33岁）— 脱衣热舞 & 狂撒钞票雨（+$275 + 小费）",
+        subtitle_cstr: c"预约项目：钢管舞  |  报酬 +$275 + 现金小费  |  已认证",
+        body_cstr: c"~g~[接受客户 — 赚取 +$275 + 小费] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓私人钢管舞表演~s~~n~~n~刷到你的 Fappages 主页立马就得联系你。想在你家客厅看场私人脱衣钢管舞——我带足了钞票，你边脱我边撒，外加 $275 预约费。",
+        chat_opening_cstr: c"嗨 ;) 我是 Fappages 上的 Luke！有空在你公寓来场私人钢管脱衣秀吗？$275 外加小费。",
+        chat_resp_cstr: c"接单 Luke（+$275 + 小费）——来我公寓吧",
+        chat_reply_crib_cstr: c"太棒了！现在就直奔你门口 ;)",
+        chat_reply_club_cstr: c"成交！你回公寓，我就在外头等你。",
     },
     // [5] Giorgio — Full VIP Incall ($425 Std / $700 VIP) — `cs_giorgio_gallo` (verified `mr1_cau`)
     FappagesAd {
@@ -780,15 +780,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_GIORGIO,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"GIORGIO (36) — LUXURY VIP BOOKING (+$425 CASH)",
-        subtitle_cstr: c"Request: Full VIP  |  Pays +$425 Cash  |  Repeat Spender",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$425] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> FULL VIP APARTMENT INCALL~s~~n~~n~Vice Beach importer looking for a full private hour at your place — bedroom, couch, or kitchen counter, your call. $425 crisp bills waiting for you.",
-        chat_opening_cstr: c"Ciao bella ;) Giorgio from Fappages. Can I book a full private VIP hour at your apartment? $425 cash.",
-        chat_resp_cstr: c"Accept Giorgio (+$425) — Come to my apartment",
-        chat_reply_crib_cstr: c"Magnifico ;) Stepping right up to your apartment now.",
-        chat_reply_club_cstr: c"Perfetto — head back to your apartment and I'll see you at the entrance.",
+        headline_cstr: c"GIORGIO（36岁）— 奢华 VIP 预约（+$425 现金）",
+        subtitle_cstr: c"预约项目：全套 VIP  |  报酬 +$425 现金  |  回头豪客",
+        body_cstr: c"~g~[接受客户 — 赚取 +$425] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓全套 VIP 服务~s~~n~~n~罪恶海滩进口商，想在你公寓包一整个私密小时——卧室、沙发还是厨房台面，随你定。$425 崭新钞票已备好。",
+        chat_opening_cstr: c"你好呀，美人 ;) 我是 Fappages 上的 Giorgio。能预约你公寓整整一小时的私密 VIP 吗？$425 现金。",
+        chat_resp_cstr: c"接单 Giorgio（+$425）——来我公寓吧",
+        chat_reply_crib_cstr: c"太迷人了 ;) 我现在就步入你的公寓。",
+        chat_reply_club_cstr: c"完美——回你公寓去，我在入口处见你。",
     },
     // [6] Omar — Private Couch Lap Dance ($325 Std / $500 VIP) — `cs_omar_dawoud` (verified `mr1_tan`)
     FappagesAd {
@@ -801,15 +801,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_OMAR,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"OMAR (34) — YACHT OWNER LAP DANCE (+$325 + VIP UPSELL)",
-        subtitle_cstr: c"Request: Lap Dance  |  Pays +$325 (+$250 VIP Upsell)  |  Verified",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$325] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> PRIVATE APARTMENT LAP DANCE~s~~n~~n~Just docked at Bayside Marina and saw your ad. Want a private VIP lap dance on your apartment couch — $325 cash upfront, and I'm more than happy to pay an extra $250 if things go further.",
-        chat_opening_cstr: c"Hey habibi ;) Omar from Fappages. Free for a private lap dance at your apartment? Paying $325 cash.",
-        chat_resp_cstr: c"Accept Omar (+$325) — Come to my apartment",
-        chat_reply_crib_cstr: c"On my way right up to your place now ;)",
-        chat_reply_club_cstr: c"Deal — head home to your apartment and I'll be right there.",
+        headline_cstr: c"OMAR（34岁）— 游艇老板膝上舞（+$325 + VIP 升级）",
+        subtitle_cstr: c"预约项目：膝上舞  |  报酬 +$325（+$250 VIP 升级）  |  已认证",
+        body_cstr: c"~g~[接受客户 — 赚取 +$325] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓私人膝上舞~s~~n~~n~游艇刚停靠湾畔码头就刷到你的广告。想在你公寓沙发上享受一场私人 VIP 膝上舞——先付 $325 现金，如果气氛到位更进一步，我非常乐意再加 $250。",
+        chat_opening_cstr: c"嗨，亲爱的 ;) 我是 Fappages 上的 Omar。有空在你公寓跳场私人膝上舞吗？$325 现金。",
+        chat_resp_cstr: c"接单 Omar（+$325）——来我公寓吧",
+        chat_reply_crib_cstr: c"现在就直奔你家来 ;)",
+        chat_reply_club_cstr: c"成交——你先回公寓，我马上就到。",
     },
     // [7] TipDollaz — Private Pole Show ($300 Std / $450 VIP)
     FappagesAd {
@@ -822,15 +822,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_TIPDOLLAZ,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"TIPDOLLAZ (30) — BIG TIPPER POLE SHOW (+$300 + HEAVY TIPS)",
-        subtitle_cstr: c"Request: Pole Dance  |  Pays +$300 + Heavy 3D Tips  |  VIP DJ",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$300 + TIPS] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> PRIVATE APARTMENT POLE SHOW~s~~n~~n~They don't call me TipDollaz for nothing. Saw you dancing at Jack of Hearts and found your Fappages ad — let me come watch you work your apartment pole and make it rain all over your floor. $300 + nonstop cash tips.",
-        chat_opening_cstr: c"Yooo Lucia ;) TipDollaz from Fappages! Let me come make it rain at your apartment pole — $300 + heavy tips.",
-        chat_resp_cstr: c"Accept TipDollaz (+$300 + Tips) — Come to my apartment",
-        chat_reply_crib_cstr: c"Pulling up to your apartment right now with a fresh band ;)",
-        chat_reply_club_cstr: c"Aight bet — head back to your apartment and I'm pulling up.",
+        headline_cstr: c"TIPDOLLAZ（30岁）— 豪撒小费钢管舞（+$300 + 巨额小费）",
+        subtitle_cstr: c"预约项目：钢管舞  |  报酬 +$300 + 巨额现金小费  |  VIP DJ",
+        body_cstr: c"~g~[接受客户 — 赚取 +$300 + 小费] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓私人钢管舞表演~s~~n~~n~大家叫我 TipDollaz 可不是白叫的。在红心杰克看过你跳舞，又找到了你的 Fappages 广告——让我去你公寓看你玩转钢管，把钞票撒满你家地板。$300 外加源源不断的现金小费。",
+        chat_opening_cstr: c"哟，露西娅 ;) 我是 Fappages 上的 TipDollaz！让我去你公寓钢管旁撒钱雨吧——$300 外加丰厚小费。",
+        chat_resp_cstr: c"接单 TipDollaz（+$300 + 小费）——来我公寓吧",
+        chat_reply_crib_cstr: c"揣着一捆新钞正往你公寓赶呢 ;)",
+        chat_reply_club_cstr: c"稳了——你回公寓，我这就开过去。",
     },
     // [8] Rafa — Full VIP Incall ($400 Std / $650 VIP)
     FappagesAd {
@@ -843,15 +843,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_LUCKY,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"RAFA (27) — LATE NIGHT FULL VIP INCALL (+$400 CASH)",
-        subtitle_cstr: c"Request: Full VIP  |  Pays +$400 Cash  |  Ready Now",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$400] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> FULL VIP APARTMENT INCALL~s~~n~~n~Saw your listing on Fappages and I'm right in the neighborhood. Ready to come over for a full VIP bedroom or couch session — $400 cash ready right now.",
-        chat_opening_cstr: c"Hey mami ;) Rafa from Fappages. Can I slide through to your apartment for a full VIP session? Got $400 cash.",
-        chat_resp_cstr: c"Accept Rafa (+$400) — Come to my apartment",
-        chat_reply_crib_cstr: c"Say less mami — walking right up to your apartment now ;)",
-        chat_reply_club_cstr: c"Bet — head back to your apartment and I'll meet you at the door.",
+        headline_cstr: c"RAFA（27岁）— 深夜全套 VIP 上门（+$400 现金）",
+        subtitle_cstr: c"预约项目：全套 VIP  |  报酬 +$400 现金  |  随时可来",
+        body_cstr: c"~g~[接受客户 — 赚取 +$400] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓全套 VIP 服务~s~~n~~n~在 Fappages 上看到你的挂牌，我正好就在附近。随时可以过去来一场卧室或沙发全套 VIP——$400 现金随时备齐。",
+        chat_opening_cstr: c"嗨，美人 ;) 我是 Fappages 上的 Rafa。能去你公寓来场全套 VIP 吗？带了 $400 现金。",
+        chat_resp_cstr: c"接单 Rafa（+$400）——来我公寓吧",
+        chat_reply_crib_cstr: c"爽快，美人——我现在就往你公寓走 ;)",
+        chat_reply_club_cstr: c"行——你回公寓去，我们在门口碰面。",
     },
     // [9] Nico — Private Couch Lap Dance ($275 Std / $450 VIP)
     FappagesAd {
@@ -864,15 +864,15 @@ pub const FAPPAGES_LUCIA_CLIENT_ADS: [FappagesAd; AD_COUNT] = [
         portrait_tex_id: TEX_MALE_LANCE,
         badge_tex_id: TEX_APP_ICON_DATING_SMALL,
         pickup_pos: LUCIA_APARTMENT_POS,
-        pickup_area_name: "your apartment",
+        pickup_area_name: "你的公寓",
         nude_profile: FemaleNudeProfile::lucia_default(),
-        headline_cstr: c"NICO (26) — PRIVATE APARTMENT LAP DANCE (+$275 + UPSELL)",
-        subtitle_cstr: c"Request: Lap Dance  |  Pays +$275 (+$250 VIP Upsell)  |  Verified",
-        body_cstr: c"~g~[ACCEPT CLIENT — EARN +$275] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~INCOMING REQUEST >> PRIVATE APARTMENT LAP DANCE~s~~n~~n~First time booking through Fappages — looking for a chill private lap dance on your couch ($275 cash), and definitely open to upgrading to a full VIP session (+$250) once we get warmed up.",
-        chat_opening_cstr: c"Hey Lucia ;) Nico from Fappages. Can I come over for a private lap dance at your place? Got $275 cash.",
-        chat_resp_cstr: c"Accept Nico (+$275) — Come to my apartment",
-        chat_reply_crib_cstr: c"Awesome, heading straight up to your apartment now ;)",
-        chat_reply_club_cstr: c"Cool! Head to your apartment and I'll meet you right outside.",
+        headline_cstr: c"NICO（26岁）— 公寓私人膝上舞（+$275 + 加钟升级）",
+        subtitle_cstr: c"预约项目：膝上舞  |  报酬 +$275（+$250 VIP 升级）  |  已认证",
+        body_cstr: c"~g~[接受客户 — 赚取 +$275] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~新客户预约 >> 公寓私人膝上舞~s~~n~~n~第一次在 Fappages 上预约——想在你家沙发上轻松享受一场私人膝上舞（$275 现金），等聊嗨了非常欢迎升级成全套 VIP（再加 $250）。",
+        chat_opening_cstr: c"嗨，露西娅 ;) 我是 Fappages 上的 Nico。能去你家约一场私人膝上舞吗？带了 $275 现金。",
+        chat_resp_cstr: c"接单 Nico（+$275）——来我公寓吧",
+        chat_reply_crib_cstr: c"太棒了，我现在就直奔你公寓 ;)",
+        chat_reply_club_cstr: c"酷！你回公寓，我在楼下等你。",
     },
 ];
 
@@ -1904,11 +1904,11 @@ pub fn active_ad_book_prompt_label() -> Option<String> {
     let idx = ACTIVE_AD_IDX.load(Ordering::Acquire).clamp(0, (AD_COUNT - 1) as i32) as usize;
     if is_lucia_client_mode_active() {
         if idx == 0 {
-            return Some("Manage My Escort Listing".to_owned());
+            return Some("管理我的伴游挂牌".to_owned());
         }
         let ad = &active_ads()[idx];
         let rate = effective_ad_rate(idx);
-        return Some(format!("Accept {} (+${})", ad.display_name, rate));
+        return Some(format!("接单 {}（+${}）", ad.display_name, rate));
     }
     let ad = &active_ads()[idx];
     Some(format!("发短信预约 {}（${}）", ad.display_name, ad.rate_usd))
@@ -1926,19 +1926,19 @@ fn sync_roster_for_protagonist(is_lucia: bool) {
         if client_mode && i == 0 {
             let (hl, sub, body): (&'static CStr, &'static CStr, &'static CStr) = match tier {
                 LuciaListingTier::Standard => (
-                    c"YOUR AD IS LIVE — LUCIA'S INCALL LISTING (STANDARD $250-$450)",
-                    c"ONLINE  |  Apartment Pole, Lap Dance & VIP  |  Press A to Manage",
+                    c"你的广告已上线 — 露西娅上门服务挂牌（标准 $250-$450）",
+                    c"在线  |  公寓钢管舞、膝上舞与 VIP  |  按空格 / Enter 管理",
                     ad.body_cstr,
                 ),
                 LuciaListingTier::VipHighRoller => (
-                    c"YOUR AD IS LIVE — LUCIA'S VIP INCALL LISTING ($400-$750)",
-                    c"ONLINE (VIP RATES)  |  High-Roller Clients  |  Press A to Manage",
-                    c"~g~[MANAGE LISTING] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Change Rates or Pause Ad!~s~~n~~n~~b~FAPPAGES VICE CITY >> MY ESCORT LISTING >> VIP INCALL~s~~n~~n~Your ~y~VIP HIGH-ROLLER~s~ ad is ~g~ONLINE~s~! All 9 incoming client requests below are offering premium payouts ($400-$750 + 3D cash tips).~n~~n~~y~HOW IT WORKS:~s~ Accept a client below on WhatUp!, let him walk into your apartment, then perform on your stripper pole, couch, or bed to earn real cash!",
+                    c"你的广告已上线 — 露西娅 VIP 上门服务挂牌（$400-$750）",
+                    c"在线（VIP 价位）  |  豪客专属  |  按空格 / Enter 管理",
+                    c"~g~[管理挂牌] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 调整价位或暂停广告！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 我的伴游挂牌 >> VIP 上门服务~s~~n~~n~你的 ~y~VIP 豪客~s~ 挂牌已~g~上线~s~！下方全部 9 位预约客户均提供高额报酬（$400-$750 + 现金小费）。~n~~n~~y~接单流程：~s~在 WhatUp! 接受下方客户预约，让他进入你的公寓，随后在钢管、沙发或床上提供服务即可赚取真金白银！",
                 ),
                 LuciaListingTier::Paused => (
-                    c"YOUR AD IS PAUSED — LUCIA'S INCALL LISTING (OFFLINE)",
-                    c"PAUSED  |  Incoming Alerts Off  |  Press A to Go Online",
-                    c"~y~[GO ONLINE] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Put Your Ad Back Online!~s~~n~~n~~b~FAPPAGES VICE CITY >> MY ESCORT LISTING >> PAUSED~s~~n~~n~Your Fappages listing is currently ~r~PAUSED~s~ so you won't receive random incoming client pings. You can still browse & accept any client request below anytime, or press A to go back Online!",
+                    c"你的广告已暂停 — 露西娅上门服务挂牌（已下线）",
+                    c"已暂停  |  来客提醒已关闭  |  按空格 / Enter 重新上线",
+                    c"~y~[重新上线] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 让广告重新上线！~s~~n~~n~~b~FAPPAGES 罪恶都市 >> 我的伴游挂牌 >> 已暂停~s~~n~~n~你的 Fappages 挂牌目前已~r~暂停~s~，暂时不会收到随机客户通知。你仍可随时浏览并接受下方的客户预约，或按确认键重新上线！",
                 ),
             };
             bbc_mods::pause_entries::set_label(TXT_AD_HEADLINE_BASE + idx, Some(hl));
@@ -1948,30 +1948,30 @@ fn sync_roster_for_protagonist(is_lucia: bool) {
             let rate = effective_ad_rate(i);
             let kind = FAPPAGES_LUCIA_CLIENT_KINDS[i];
             if let Ok(hl) = std::ffi::CString::new(format!(
-                "{} — {} (+${rate} VIP{})",
+                "{} — {}（+${rate} VIP{}）",
                 ad.display_name.to_uppercase(),
-                kind.short_label().to_uppercase(),
-                if kind == ClientRequestKind::PoleShow { " + TIPS" } else { "" }
+                kind.short_label(),
+                if kind == ClientRequestKind::PoleShow { " + 小费" } else { "" }
             )) {
                 bbc_mods::pause_entries::set_label(TXT_AD_HEADLINE_BASE + idx, Some(Box::leak(hl.into_boxed_c_str())));
             }
             if let Ok(sub) = std::ffi::CString::new(format!(
-                "VIP Request: {}  |  Pays +${rate} Cash  |  Ready Now",
+                "VIP 预约：{}  |  报酬 +${rate} 现金  |  随时可来",
                 kind.short_label()
             )) {
                 bbc_mods::pause_entries::set_label(TXT_AD_SUBTITLE_BASE + idx, Some(Box::leak(sub.into_boxed_c_str())));
             }
             if let Ok(body) = std::ffi::CString::new(format!(
-                "~g~[ACCEPT VIP CLIENT — EARN +${rate}] Press ~INPUT_CELLPHONE_SELECT~ (A / Enter) to Reply on WhatUp!~s~~n~~n~~b~VIP HIGH-ROLLER REQUEST >> {}~s~~n~~n~{} saw your VIP Fappages listing and is ready to come over to your apartment right now for a {} — paying ~g~+${rate} cash~s~{}.",
-                kind.short_label().to_uppercase(),
+                "~g~[接受 VIP 客户 — 赚取 +${rate}] 按 ~INPUT_CELLPHONE_SELECT~ (按空格 / Enter) 前往 WhatUp! 回复！~s~~n~~n~~b~VIP 豪客预约 >> {}~s~~n~~n~{} 看到了你的 VIP Fappages 挂牌，现在就想来你公寓享受{}——直接支付 ~g~+${rate} 现金~s~{}。",
+                kind.short_label(),
                 ad.display_name,
                 kind.short_label(),
                 if kind == ClientRequestKind::PoleShow {
-                    " plus live 3D cash tips at your pole (and +$250 if upgraded to full VIP)"
+                    "，跳舞时还会狂撒现金小费（升级全套 VIP 再加 $250）"
                 } else if kind == ClientRequestKind::LapDance {
-                    " (plus +$250 if upgraded to a full VIP session)"
+                    "（升级全套 VIP 再加 $250）"
                 } else {
-                    " straight into your wallet on completion"
+                    "，完成后直接入账"
                 }
             )) {
                 bbc_mods::pause_entries::set_label(TXT_AD_BODY_BASE + idx, Some(Box::leak(body.into_boxed_c_str())));
@@ -1993,24 +1993,24 @@ fn sync_roster_for_protagonist(is_lucia: bool) {
 /// Registers all static Fappages Backpage classifieds text labels via `bbc_mods::pause_entries`.
 pub fn register_labels() {
     bbc_mods::pause_entries::set_label(TXT_FAPPAGES_APP_NAME, Some(c"Fappages"));
-    bbc_mods::pause_entries::set_label(TXT_FAPPAGES_BACK, Some(c"Back"));
+    bbc_mods::pause_entries::set_label(TXT_FAPPAGES_BACK, Some(c"返回"));
     sync_roster_for_protagonist(is_lucia_mode());
 }
 
 fn apply_stock_news_overrides(enable: bool) {
     if enable {
         let banner = if is_lucia_client_mode_active() {
-            c"MY LISTING  |  PAYING CLIENT REQUESTS  |  FAPPAGES"
+            c"我的挂牌  |  付费客户预约  |  FAPPAGES"
         } else {
-            c"SPONSORED  |  TOP AD  |  FAPPAGES VICE CITY"
+            c"精选置顶  |  热门广告  |  FAPPAGES 罪恶都市"
         };
         bbc_mods::pause_entries::set_label(STOCK_LABEL_BREAKING_NEWS, Some(banner));
         let crumb = if is_lucia_client_mode_active() {
-            c"Fappages > My Listing > Clients"
+            c"Fappages > 我的挂牌 > 客户预约"
         } else if is_lucia_mode() {
-            c"Fappages > Vice City > Men"
+            c"Fappages > 罪恶都市 > 男伴游"
         } else {
-            c"Fappages > Vice City > Escorts"
+            c"Fappages > 罪恶都市 > 伴游"
         };
         bbc_mods::pause_entries::set_label(STOCK_LABEL_CAF_GOBACK, Some(crumb));
     } else {

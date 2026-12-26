@@ -367,7 +367,7 @@ static YES: Mutex<Option<(&'static str, usize)>> = Mutex::new(None);
 /// She follows him now, or it came to nothing. Says so once.
 pub fn announce_yes(follows: bool) {
     let Some((msg, won)) = YES.lock().unwrap_or_else(|e| e.into_inner()).take() else { return };
-    let msg = if follows { msg } else { "She said yes, but you lost her. She isn't following you." };
+    let msg = if follows { msg } else { "她答应了，但你把她弄丢了，她没有跟上来。" };
     tracing::info!("intimacy/flirt: her yes: follows={follows}");
     // It waits for the photo for Strangers, if one is being taken, so that it is not in it.
     let hearts = (follows && won != 0).then_some((4, Beat::Up));

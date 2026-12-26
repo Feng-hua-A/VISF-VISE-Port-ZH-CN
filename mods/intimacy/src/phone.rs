@@ -256,97 +256,97 @@ pub const STORY_MALE_CONTACTS: [StoryMaleContact; STORY_MALE_COUNT] = [
     StoryMaleContact {
         display_name: "Raul",
         display_name_cstr: c"Raul Bautista",
-        preview_cstr: c"No job tonight, Lucia. Come unwind with me.",
+        preview_cstr: c"今晚没活儿，露西亚，过来放松一下吧。",
         model_key: 0x0520_920F_DF95_1443,
         avatar_tex_id: TEX_CONTACT_RAUL,
         pickup_pos: POS_RAULS_HOUSEBOAT,
-        pickup_area_name: "his houseboat on the bay",
+        pickup_area_name: "他在海湾的船屋",
         male_nude_profile: MaleNudeProfile::tan_latino(),
-        chat_opening_cstr: c"Lucia. Everything's quiet on the bay tonight — text me if you want to forget the score for a while.",
-        chat_resp_cstr: c"Come over to my place, Raul.",
-        chat_lucia_msg_cstr: c"Forget business tonight — want to come over to my place?",
-        chat_reply_crib_cstr: c"Say no more, chica. Heading straight to your place now.",
-        chat_reply_spot_cstr: c"Swing by my houseboat on the bay — I'll be out front.",
+        chat_opening_cstr: c"露西亚，今晚海湾这边挺安静的——想暂时忘掉那些破事的话就给我发消息。",
+        chat_resp_cstr: c"来我住处吧，Raul。",
+        chat_lucia_msg_cstr: c"今晚别管生意了——要不要来我这儿？",
+        chat_reply_crib_cstr: c"没问题，姑娘。我现在就直接去你住处。",
+        chat_reply_spot_cstr: c"开到我海湾的船屋来——我在外面等你。",
     },
     // [1] Boobie Ike (`cs_boobie_ike`, `mr1_afr`, 18 outfits, built-in `0x557E_EA34` genitals)
     StoryMaleContact {
         display_name: "Boobie",
         display_name_cstr: c"Boobie Ike",
-        preview_cstr: c"VIP room's open whenever you wanna slide through ;)",
+        preview_cstr: c"VIP 包厢随时为你敞开，想来就说 ;)",
         model_key: 0x1AC3_3233_2A7E_7C3F,
         avatar_tex_id: TEX_CONTACT_BOOBIE,
         pickup_pos: crate::fappages::CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "跨城区的红心杰克夜店",
         male_nude_profile: MaleNudeProfile::deep_brown(),
-        chat_opening_cstr: c"Lucia! Boobie got the club handled tonight — hit me up if you want some real Vice City company.",
-        chat_resp_cstr: c"Slide through to my place, Boobie.",
-        chat_lucia_msg_cstr: c"Got the night free — wanna come spend it at my place?",
-        chat_reply_crib_cstr: c"Say less mama — on my way to your door right now.",
-        chat_reply_spot_cstr: c"Pull up outside Jack of Hearts Crosstown — I'll step straight out.",
+        chat_opening_cstr: c"露西亚！今晚夜店我都安排妥了——想要点罪恶城顶级陪伴就找我。",
+        chat_resp_cstr: c"来我住处坐坐吧，Boobie。",
+        chat_lucia_msg_cstr: c"今晚刚好有空——要不要来我住处过夜？",
+        chat_reply_crib_cstr: c"话不多说宝贝，我现在就往你家门口赶。",
+        chat_reply_spot_cstr: c"把车开到跨城区红心杰克夜店门口——我马上出来。",
     },
     // [2] Dre'Quan Priest (`cs_drequan`, `mr1_afr`, 36 outfits)
     StoryMaleContact {
         display_name: "Dre'Quan",
         display_name_cstr: c"Dre'Quan Priest",
-        preview_cstr: c"Studio's wrapped — hit me if you're up late.",
+        preview_cstr: c"录音棚刚收工——要是还没睡就找我。",
         model_key: 0x7BEC_E054_2858_499B,
         avatar_tex_id: TEX_CONTACT_DREQUAN,
         pickup_pos: crate::fappages::CLUB_JACK_OF_HEARTS_POS,
-        pickup_area_name: "The Jack of Hearts in Crosstown",
+        pickup_area_name: "跨城区的红心杰克夜店",
         male_nude_profile: MaleNudeProfile::deep_brown(),
-        chat_opening_cstr: c"Yo Lucia, just wrapped at the studio. If you need a break from the madness, text me.",
-        chat_resp_cstr: c"Come hang at my place, Dre'Quan.",
-        chat_lucia_msg_cstr: c"Definitely need a break — want to come over to mine?",
-        chat_reply_crib_cstr: c"Bet. Heading straight over to your crib now ;)",
-        chat_reply_spot_cstr: c"Come scoop me outside Jack of Hearts Crosstown.",
+        chat_opening_cstr: c"哟露西亚，刚从录音棚出来。要是想从这一堆破事里喘口气，给我发消息。",
+        chat_resp_cstr: c"来我住处玩吧，Dre'Quan。",
+        chat_lucia_msg_cstr: c"确实想喘口气——要来我这儿吗？",
+        chat_reply_crib_cstr: c"妥了。这就直接去你住处 ;)",
+        chat_reply_spot_cstr: c"来跨城区红心杰克夜店门口接我吧。",
     },
     // [3] Brian Heder (`cs_brian_heder`, `mr1_cau`, 20 outfits)
     StoryMaleContact {
         display_name: "Brian",
         display_name_cstr: c"Brian Heder",
-        preview_cstr: c"Keys are quiet tonight. Let's have a drink.",
+        preview_cstr: c"今晚群岛挺清静，喝一杯吧。",
         model_key: 0xB691_2A80_ED6C_91A8,
         avatar_tex_id: TEX_CONTACT_BRIAN,
         pickup_pos: POS_BRIANS_BOATWORKS,
-        pickup_area_name: "Brian's Boatworks in Key Lento",
+        pickup_area_name: "凯伦托的布莱恩船厂",
         male_nude_profile: MaleNudeProfile::caucasian(),
-        chat_opening_cstr: c"Hey Lucia. Lori's out of town and the boatyard's locked up — text me if you want some company.",
-        chat_resp_cstr: c"Come over to my place, Brian.",
-        chat_lucia_msg_cstr: c"Sounds good to me — want to come over to my place?",
-        chat_reply_crib_cstr: c"Grabbing a bottle and heading right up to your place.",
-        chat_reply_spot_cstr: c"Swing by Brian's Boatworks in Key Lento — I'll be out front.",
+        chat_opening_cstr: c"嗨露西亚，洛里出城了，船厂也锁好了——想找人作伴就发消息给我。",
+        chat_resp_cstr: c"来我住处吧，Brian。",
+        chat_lucia_msg_cstr: c"听起来不错——要不要来我这儿？",
+        chat_reply_crib_cstr: c"我拿瓶酒，马上就去你住处。",
+        chat_reply_spot_cstr: c"顺路来凯伦托的布莱恩船厂——我在外头等你。",
     },
     // [4] Cal Hampton (`cs_cal`, `mr1_cau`, 45 outfits)
     StoryMaleContact {
         display_name: "Cal",
         display_name_cstr: c"Cal Hampton",
-        preview_cstr: c"Off the scanners for once... wanna hang?",
+        preview_cstr: c"难得离开监听台……要不要一起玩？",
         model_key: 0x78B2_6FDE_4636_0CD8,
         avatar_tex_id: TEX_CONTACT_DEFAULT,
         pickup_pos: POS_RUSTY_ANCHOR,
-        pickup_area_name: "The Rusty Anchor in Key Lento",
+        pickup_area_name: "凯伦托的生锈铁锚酒吧",
         male_nude_profile: MaleNudeProfile::caucasian(),
-        chat_opening_cstr: c"Hey Lucia, finally stepped away from the radios. If you're bored, hit me up.",
-        chat_resp_cstr: c"Come over to my place, Cal.",
-        chat_lucia_msg_cstr: c"I could use the company — wanna come over to my place?",
-        chat_reply_crib_cstr: c"Whoa, seriously? I'm already on my way over!",
-        chat_reply_spot_cstr: c"I'm outside The Rusty Anchor in Key Lento — pick me up!",
+        chat_opening_cstr: c"嗨露西亚，总算从无线电旁边脱身了。要是无聊的话随时找我。",
+        chat_resp_cstr: c"来我住处吧，Cal。",
+        chat_lucia_msg_cstr: c"正好想找人陪陪——要来我这儿吗？",
+        chat_reply_crib_cstr: c"哇，认真的？我已经动身过来了！",
+        chat_reply_spot_cstr: c"我在凯伦托的生锈铁锚酒吧外面——快来接我！",
     },
     // [5] Jason Duval (`player_story000_01`, `mr1_cau`, native `0x7D49_E472` genitals)
     StoryMaleContact {
         display_name: "Jason",
         display_name_cstr: c"Jason",
-        preview_cstr: c"Miss you already babe. Text me when you're free ;)",
+        preview_cstr: c"已经开始想你了宝贝，有空给我发消息 ;)",
         model_key: JASON_MODEL_KEY,
         avatar_tex_id: TEX_CONTACT_JASON_AVATAR,
         pickup_pos: POS_RUSTY_ANCHOR,
-        pickup_area_name: "The Rusty Anchor in Key Lento",
+        pickup_area_name: "凯伦托的生锈铁锚酒吧",
         male_nude_profile: MaleNudeProfile::jason_native(),
-        chat_opening_cstr: c"Hey babe, been thinking about you all day. Text me whenever you want me all to yourself ;)",
-        chat_resp_cstr: c"Get over here, Jason ;)",
-        chat_lucia_msg_cstr: c"Stop talking and get over to my place right now ;)",
-        chat_reply_crib_cstr: c"Heading straight to your door right now babe ;)",
-        chat_reply_spot_cstr: c"Come pick me up outside The Rusty Anchor — I'm waiting.",
+        chat_opening_cstr: c"嗨宝贝，想了你一整天。什么时候想独占我，随时给我发消息 ;)",
+        chat_resp_cstr: c"赶紧过来，Jason ;)",
+        chat_lucia_msg_cstr: c"少废话，现在就滚来我住处 ;)",
+        chat_reply_crib_cstr: c"宝贝，我现在就直奔你家门口 ;)",
+        chat_reply_spot_cstr: c"来生锈铁锚酒吧外面接我——我等着你。",
     },
 ];
 
@@ -424,15 +424,15 @@ const TXT_STRANGERS: u32 = 0xBEBE_536A;
 const ANSWERS: [&CStr; 3] = [c"这就过来。", c"改天再约。", c"今晚没空。"];
 /// VISF puts its own drawing in this unused icon of the game (`strangers_textures.rs`).
 const TEX_STRANGERS_ICON: u64 = 0x7F76_BAFA_77B6_7264;
-const RAW_ESCORT_JASON_MSG: &CStr = c"Saw your Fappages ad — I'm ready to book tonight.";
-const RAW_ESCORT_RESP_AGAIN: &CStr = c"Book again / head over?";
-const RAW_PESTER_JASON_MSG: &CStr = c"Hey! Saw we matched on Pester — let's link up!";
-const RAW_PESTER_RESP_AGAIN: &CStr = c"Still down to hang out?";
+const RAW_ESCORT_JASON_MSG: &CStr = c"看到你的 Fappages 广告了——今晚想约你。";
+const RAW_ESCORT_RESP_AGAIN: &CStr = c"再次预约 / 叫她过来？";
+const RAW_PESTER_JASON_MSG: &CStr = c"嗨！看到我们在 Pester 配对成功了——出来见一面吧！";
+const RAW_PESTER_RESP_AGAIN: &CStr = c"还想一起出来玩吗？";
 const PESTER_CHAT_OFFSET: i32 = 1000;
 // Keep the contact identity through the typing delay even after the phone closes
 // or the player switches from Strangers back to Pester.
 const STRANGERS_CHAT_OFFSET: i32 = 1500;
-const RAW_STRANGERS_JASON_MSG: &CStr = c"Hey, good meeting you! Want to hang out again?";
+const RAW_STRANGERS_JASON_MSG: &CStr = c"嗨，很高兴认识你！还想再一起玩吗？";
 const STORY_MALE_CHAT_OFFSET: i32 = 2000;
 
 struct ActivePartnerInfo {
@@ -470,12 +470,12 @@ fn active_partner_info(slot_idx: i32) -> Option<ActivePartnerInfo> {
         let ad = &crate::fappages::active_ads()[idx];
         let client_mode = crate::fappages::is_lucia_client_mode_active();
         let sent_msg = if client_mode {
-            c"Come on up to my apartment — door's unlocked. Bring cash ;)"
+            c"来我公寓吧——门没锁，记得带现金 ;)"
         } else {
             RAW_ESCORT_JASON_MSG
         };
         let resp_again = if client_mode {
-            c"Invite him over again ;)"
+            c"再约他过来 ;)"
         } else {
             RAW_ESCORT_RESP_AGAIN
         };
@@ -528,16 +528,16 @@ const PAR_STR_SUBTYPE_HASH64: u8 = 0x0E;
 const PAR_STRUCT_SUBTYPE_EMBEDDED: u8 = 0x00;
 
 const RAW_NAME_MANDY: &CStr = c"Mandy";
-const RAW_PREVIEW_IDLE: &CStr = c"Text me anytime you want some company ;)";
-const RAW_PREVIEW_INVITED: &CStr = c"Hell yes. Come pick me up ;)";
-const RAW_MSG_OPENING: &CStr = c"Hey Jason, thanks again for fixing my sink. Text me anytime you want some company ;)";
-const RAW_RESP_INVITE: &CStr = c"Want to come over to my place?";
-const RAW_MSG_JASON_INVITE: &CStr = c"Want to come over to my place?";
-const RAW_MSG_MANDY_REPLY: &CStr = c"Hell yes. Come pick me up, or I'll head right over ;)";
-const RAW_MSG_TYPING: &CStr = c"Mandy is typing...";
-const RAW_RESP_INVITE_AGAIN: &CStr = c"Still down to come over?";
-const RAW_PREVIEW_FOLLOWUP: &CStr = c"That was amazing... text me anytime for round two ;)";
-const RAW_MSG_FOLLOWUP: &CStr = c"That was amazing, Jason... text me anytime you want round two ;)";
+const RAW_PREVIEW_IDLE: &CStr = c"想找人作伴的时候随时给我发消息 ;)";
+const RAW_PREVIEW_INVITED: &CStr = c"那必须的，快来接我 ;)";
+const RAW_MSG_OPENING: &CStr = c"嗨杰森，再次谢谢你帮我修水槽。想找人陪的话随时给我发消息 ;)";
+const RAW_RESP_INVITE: &CStr = c"想来我住处坐坐吗？";
+const RAW_MSG_JASON_INVITE: &CStr = c"想来我住处坐坐吗？";
+const RAW_MSG_MANDY_REPLY: &CStr = c"那必须的。你来接我，或者我自己过去找你 ;)";
+const RAW_MSG_TYPING: &CStr = c"Mandy 正在输入……";
+const RAW_RESP_INVITE_AGAIN: &CStr = c"还想过来玩吗？";
+const RAW_PREVIEW_FOLLOWUP: &CStr = c"刚才太棒了……想再来一轮随时找我 ;)";
+const RAW_MSG_FOLLOWUP: &CStr = c"刚才太棒了，杰森……什么时候想再来一轮随时给我发消息 ;)";
 
 /// Conversation progression state for Mandy's WhatUp! thread.
 #[repr(u8)]
@@ -1436,8 +1436,8 @@ pub fn register_labels() {
     bbc_mods::pause_entries::set_label(TXT_RESP_INVITE_AGAIN, Some(RAW_RESP_INVITE_AGAIN));
     bbc_mods::pause_entries::set_label(TXT_PREVIEW_FOLLOWUP, Some(RAW_PREVIEW_FOLLOWUP));
     bbc_mods::pause_entries::set_label(TXT_MSG_FOLLOWUP, Some(RAW_MSG_FOLLOWUP));
-    bbc_mods::pause_entries::set_label(TXT_PROMPT_SEND, Some(c"Send"));
-    bbc_mods::pause_entries::set_label(TXT_PROMPT_BACK, Some(c"Back"));
+    bbc_mods::pause_entries::set_label(TXT_PROMPT_SEND, Some(c"发送"));
+    bbc_mods::pause_entries::set_label(TXT_PROMPT_BACK, Some(c"返回"));
     for (i, sm) in STORY_MALE_CONTACTS.iter().enumerate() {
         bbc_mods::pause_entries::set_label(TXT_STORY_MALE_NAME_BASE + i as u32, Some(sm.display_name_cstr));
         bbc_mods::pause_entries::set_label(TXT_STORY_MALE_PREVIEW_BASE + i as u32, Some(sm.preview_cstr));

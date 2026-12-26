@@ -158,13 +158,13 @@ pub const JACK_OF_HEARTS_ARCH_KEY: u64 = 0xA759_5277_6FFE_DEE3;
 /// `row=571` + live stage dancer sweeps across both stepped 1st-floor levels).
 pub const JACK_OF_HEARTS_STAGE_ZONES: &[ClubStageZone] = &[
     ClubStageZone {
-        label: "Main Stage",
+        label: "主舞台",
         min: Vec3::new(-686.5, 1212.5, 3.65),
         max: Vec3::new(-676.0, 1222.5, 4.65),
         surrounding_floor_ped_z: 3.38,
     },
     ClubStageZone {
-        label: "West Stage",
+        label: "西侧舞台",
         min: Vec3::new(-703.0, 1202.0, 3.84),
         max: Vec3::new(-697.5, 1210.5, 4.65),
         surrounding_floor_ped_z: 3.56,
@@ -189,14 +189,14 @@ pub const JACK_OF_HEARTS_STAGE_POLES: &[Vec3] = &[
 ///   (`+2.74 rad`, `outward = (-0.391, -0.920)`) directly into open booth center `(-684.0, 1229.3)`.
 pub const JACK_OF_HEARTS_VIP_BOOTHS: &[ClubVipBoothSpec] = &[
     ClubVipBoothSpec {
-        label: "2F VIP Booth #1",
+        label: "二楼 1 号 VIP 包厢",
         seat_pos: Vec3::new(-678.21, 1228.64, 6.12),
         floor_z: 5.62,
         surface_z: 6.12,
         heading_rad: 2.79,
     },
     ClubVipBoothSpec {
-        label: "2F VIP Booth #2",
+        label: "二楼 2 号 VIP 包厢",
         seat_pos: Vec3::new(-684.06, 1231.40, 6.08),
         floor_z: 5.62,
         surface_z: 6.08,
@@ -206,7 +206,7 @@ pub const JACK_OF_HEARTS_VIP_BOOTHS: &[ClubVipBoothSpec] = &[
 
 pub const CLUB_VENUES: &[ClubVenue] = &[ClubVenue {
     id: "jack_of_hearts",
-    name: "The Jack of Hearts",
+    name: "红心杰克夜店",
     arch_key: JACK_OF_HEARTS_ARCH_KEY,
     exterior_pos: Vec3::new(-676.60, 1231.90, 2.80),
     interior_radius_m: 48.0,
@@ -273,7 +273,7 @@ pub(crate) struct PairedLapMove {
 
 const LAP_DANCE_MOVES: &[PairedLapMove] = &[
     PairedLapMove {
-        label: "Front Lap Dance",
+        label: "正面大腿舞",
         dict: "scripted@non_interactive_events@club@delights@private_dance@dancer_private_dance",
         clip_female: "loop_front_1m_1f_ped_00",
         clip_male: "loop_front_1m_1f_ped_01",
@@ -283,7 +283,7 @@ const LAP_DANCE_MOVES: &[PairedLapMove] = &[
         female_dyaw_deg: 179.3,
     },
     PairedLapMove {
-        label: "Front Tease Flourish",
+        label: "正面挑逗花式",
         dict: "scripted@non_interactive_events@club@delights@private_dance@dancer_private_dance",
         clip_female: "flourish_front_1_1m_1f_ped_00",
         clip_male: "flourish_front_1_1m_1f_ped_01",
@@ -293,7 +293,7 @@ const LAP_DANCE_MOVES: &[PairedLapMove] = &[
         female_dyaw_deg: 179.3,
     },
     PairedLapMove {
-        label: "Rear Lap Grind",
+        label: "背面贴身磨蹭",
         dict: "scripted@non_interactive_events@club@delights@private_dance@dancer_private_dance",
         clip_female: "loop_rear_1m_1f_ped_00",
         clip_male: "loop_rear_1m_1f_ped_01",
@@ -303,7 +303,7 @@ const LAP_DANCE_MOVES: &[PairedLapMove] = &[
         female_dyaw_deg: 4.8,
     },
     PairedLapMove {
-        label: "Rear Twerk Flourish",
+        label: "背面电臀花式",
         dict: "scripted@non_interactive_events@club@delights@private_dance@dancer_private_dance",
         clip_female: "flourish_rear_1_1m_1f_ped_00",
         clip_male: "flourish_rear_1_1m_1f_ped_01",
@@ -313,7 +313,7 @@ const LAP_DANCE_MOVES: &[PairedLapMove] = &[
         female_dyaw_deg: 4.8,
     },
     PairedLapMove {
-        label: "On-Top Straddle",
+        label: "骑坐挑逗",
         dict: "scripted@non_interactive_events@club@delights@private_dance@dancer_private_dance",
         clip_female: "loop_top_1m_1f_ped_00",
         clip_male: "loop_top_1m_1f_ped_01",
@@ -323,7 +323,7 @@ const LAP_DANCE_MOVES: &[PairedLapMove] = &[
         female_dyaw_deg: -127.7,
     },
     PairedLapMove {
-        label: "On-Top Flourish",
+        label: "骑坐花式",
         dict: "scripted@non_interactive_events@club@delights@private_dance@dancer_private_dance",
         clip_female: "flourish_top_1_1m_1f_ped_00",
         clip_male: "flourish_top_1_1m_1f_ped_01",
@@ -333,7 +333,7 @@ const LAP_DANCE_MOVES: &[PairedLapMove] = &[
         female_dyaw_deg: -127.7,
     },
     PairedLapMove {
-        label: "VIP Hands-On Tease",
+        label: "VIP 亲密挑逗",
         dict: "scripted@non_interactive_events@club@vip@hangout@handsy",
         clip_female: "handsy_sitting_loop_ped_00",
         clip_male: "handsy_sitting_loop_ped_01",

@@ -380,12 +380,12 @@ impl JoinNo<'_> {
     /// What the player is told. `name` is who was going to be invited.
     pub fn notice(self, name: &str) -> String {
         match self {
-            JoinNo::Full => "You already have two people with you.".into(),
-            JoinNo::SamePerson => format!("{name} is already with you."),
-            JoinNo::SendHomeFirst(who) => format!("Send {who} home first."),
-            JoinNo::ThreeMen => format!("No scenes for three men. {name} was not invited."),
-            JoinNo::NoScenes => format!("No scenes for this group. {name} was not invited."),
-            JoinNo::NoPack => "The animations for this trio are not installed.".into(),
+            JoinNo::Full => "你身边已经有两位同伴了。".into(),
+            JoinNo::SamePerson => format!("{name} 已经在你身边了。"),
+            JoinNo::SendHomeFirst(who) => format!("请先送 {who} 回家。"),
+            JoinNo::ThreeMen => format!("没有三男场景，未邀请 {name}。"),
+            JoinNo::NoScenes => format!("该组合暂无可用场景，未邀请 {name}。"),
+            JoinNo::NoPack => "未安装该三人组合的动作包。".into(),
         }
     }
 }
@@ -558,8 +558,8 @@ impl Start {
     /// What the player is told when nothing starts.
     pub const fn notice(self) -> Option<&'static str> {
         match self {
-            Start::TooFar => Some("Bring both of them closer."),
-            Start::NoRoom => Some("No room for three here. Try a bed or open floor."),
+            Start::TooFar => Some("请把两人都带得更近一点。"),
+            Start::NoRoom => Some("这里空间不够三个人，换张床或开阔地面试试。"),
             _ => None,
         }
     }

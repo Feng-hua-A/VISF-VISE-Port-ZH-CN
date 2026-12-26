@@ -2024,7 +2024,10 @@ fn tick_frame() {
     focus::note_aim(on_foot_keys && pad.held(gamepad::BTN_LT));
     focus::tick_frame(focus_keys);
     car_rows::tick_frame([(b'X' as i32, gamepad::BTN_X), (VK_SPACE as i32, gamepad::BTN_A), (b'R' as i32, gamepad::BTN_B)]
-        .map(|(key, button)| keys.held(key) || pad.held(button)));
+        .map(|(fallback_key, button)| {
+            let key = keybinds::icon_vk_of(button).unwrap_or(fallback_key);
+            keys.held(key) || pad.held(button)
+        }));
     // The question on the screen. What answered it does nothing else in this frame; the answer is used in the next.
     let input = talk_ui::Input::read(|k| keys.held(k), |b| pad.held(b), is_kbm_input_active(), foreground);
     if talk_ui::tick_frame(now, input) {

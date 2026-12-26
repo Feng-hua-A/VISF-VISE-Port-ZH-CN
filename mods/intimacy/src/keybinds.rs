@@ -1078,16 +1078,24 @@ impl KbmIconMap {
     }
 
     /// Parses VODKA's `bindings.ini` (matching `larp_game::prompts::labels_for`, which picks the
-    /// FIRST labelable key per gamepad button).
+    /// FIRST labelable key per gamepad button, and applying VODKA's `AutoPadLayout = 1` 4-button
+    /// face/stick icon rotation: `A←X`, `X←B`, `B←LS`, `LS←A`).
     pub fn parse_bindings_ini(text: &str) -> Self {
         let mut map = Self::vodka_default();
+        let mut auto_pad_layout = true;
         for raw in text.lines() {
             let line = raw.trim();
             if line.is_empty() || line.starts_with('#') || line.starts_with(';') {
                 continue;
             }
             let Some((k, v)) = line.split_once('=') else { continue };
-            let pad_btn = match k.trim().to_ascii_lowercase().as_str() {
+            let key_low = k.trim().to_ascii_lowercase();
+            if key_low == "autopadlayout" || key_low == "auto_pad_layout" {
+                let val = v.trim();
+                auto_pad_layout = val != "0" && !val.eq_ignore_ascii_case("false") && !val.eq_ignore_ascii_case("off");
+                continue;
+            }
+            let pad_btn = match key_low.as_str() {
                 "a" => gamepad::BTN_A,
                 "b" => gamepad::BTN_B,
                 "x" => gamepad::BTN_X,
@@ -1112,6 +1120,16 @@ impl KbmIconMap {
                 .find(|&vk| Self::is_labelable_keycap_vk(vk))
                 .unwrap_or(0);
             map.set_slot(pad_btn, first_vk);
+        }
+        if auto_pad_layout {
+            let vk_a = map.key_of(gamepad::BTN_A).unwrap_or(0);
+            let vk_b = map.key_of(gamepad::BTN_B).unwrap_or(0);
+            let vk_x = map.key_of(gamepad::BTN_X).unwrap_or(0);
+            let vk_ls = map.key_of(gamepad::BTN_LTHUMB).unwrap_or(0);
+            map.set_slot(gamepad::BTN_A, vk_x);
+            map.set_slot(gamepad::BTN_X, vk_b);
+            map.set_slot(gamepad::BTN_B, vk_ls);
+            map.set_slot(gamepad::BTN_LTHUMB, vk_a);
         }
         map
     }
@@ -1196,6 +1214,19 @@ pub(super) fn extract_json_str_field(json: &str, key: &str) -> Option<String> {
 pub(super) fn find_bindings_ini_path() -> Option<PathBuf> {
     let exe_dir = std::env::current_exe().ok().and_then(|p| p.parent().map(Path::to_path_buf));
     let mut candidates: Vec<PathBuf> = Vec::new();
+    if let Some(env_path) = std::env::var_os("LARP_MNK_BINDINGS") {
+        candidates.push(PathBuf::from(env_path));
+    }
+    if let Some(appdata) = std::env::var_os("APPDATA") {
+        let vodka_dir = PathBuf::from(appdata).join("app.skuza.vodka");
+        let cfg_path = vodka_dir.join("launcher-config.json");
+        if let Ok(raw) = fs::read_to_string(&cfg_path) {
+            if let Some(b) = extract_json_str_field(&raw, "bindings") {
+                candidates.push(PathBuf::from(b));
+            }
+        }
+        candidates.push(vodka_dir.join("bindings.ini"));
+    }
     if let Some(ref dir) = exe_dir {
         let cfg_path = dir.join("launcher-config.json");
         if let Ok(raw) = fs::read_to_string(&cfg_path) {
@@ -1481,6 +1512,11 @@ pub fn name_on_row(btn: u32, kbm: bool) -> String {
     let _ = current();
     let key = if kbm { state().lock().ok().and_then(|g| g.icon_map.key_of(btn)) } else { None };
     key.map_or_else(|| pad_btn_to_name(btn).to_owned(), vk_to_name)
+}
+
+/// Returns the PC virtual-key code whose keycap icon the runner draws for `btn`, if any.
+pub fn icon_vk_of(btn: u32) -> Option<i32> {
+    state().lock().ok().and_then(|g| g.icon_map.key_of(btn))
 }
 
 /// Fork, tests only: the icons of the game run by VODKA with its own bindings.
@@ -1877,11 +1913,11 @@ pub fn choice_values(action: Action) -> Vec<String> {
     opts.into_iter()
         .map(|kp| {
             let name = if is_prompt_action && kp == KeyPair::NONE {
-                "Game Prompt (Default)".to_owned()
+                "游戏默认提示".to_owned()
             } else if choice_options_for(action).contains(&kp) {
                 kp.format_ini()
             } else {
-                format!("Custom ({})", kp.format_ini())
+                format!("自定义 ({})", kp.format_ini())
             };
             // Only the key it has now can be a shared one: put by hand in the file.
             match binds.taken_by(action, kp) {

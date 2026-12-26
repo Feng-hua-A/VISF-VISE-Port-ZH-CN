@@ -202,7 +202,7 @@ impl NativeDanceMove {
 /// Non-looping spin clips automatically advance to the next looping pose on completion.
 const POLE_MOVES: &[NativeDanceMove] = &[
     NativeDanceMove {
-        label: "Pole Pose B (High)",
+        label: "钢管舞姿 B（高位）",
         dict: "scripted@businesses@strip_club@joh@pole_dancer@pose_a_and_b",
         dict_hash_override: 0,
         clip: "b_high_base_ped_00",
@@ -213,7 +213,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Lucia Pole Practice",
+        label: "露西亚钢管练习",
         dict: "scripted@safehouse@vig@ch3@ig1_stripper_pole_interaction",
         dict_hash_override: 0,
         clip: "pole_dance_practice_lucia",
@@ -226,7 +226,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Spin CW (Low)",
+        label: "顺时针绕杆旋转（低位）",
         dict: "scripted@businesses@strip_club@joh@club_joh_vip_pole_dancer@low_a",
         dict_hash_override: 0,
         clip: "low_a_pole_main_trans_low_b_pole_cw_ped_00",
@@ -237,7 +237,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Pose B (Low)",
+        label: "钢管舞姿 B（低位）",
         dict: "scripted@businesses@strip_club@joh@pole_dancer@pose_a_and_b",
         dict_hash_override: 0,
         clip: "b_low_base_ped_00",
@@ -248,7 +248,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Spin CCW (Low)",
+        label: "逆时针绕杆旋转（低位）",
         dict: "scripted@businesses@strip_club@joh@club_joh_vip_pole_dancer@low_b",
         dict_hash_override: 0,
         clip: "low_b_pole_main_trans_low_d_pole_ccw_ped_00",
@@ -259,7 +259,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Pose A (Low)",
+        label: "钢管舞姿 A（低位）",
         dict: "scripted@businesses@strip_club@joh@pole_dancer@pose_a_and_b",
         dict_hash_override: 0,
         clip: "a_low_base_ped_00",
@@ -270,7 +270,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Spin 180 (Low)",
+        label: "180° 绕杆旋转（低位）",
         dict: "scripted@businesses@strip_club@joh@club_joh_vip_pole_dancer@low_a",
         dict_hash_override: 0,
         clip: "low_a_pole_main_trans_low_b_pole_180_long_ped_00",
@@ -281,7 +281,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Delights Pole Spin",
+        label: "欢愉旋转舞",
         dict: "scripted@non_interactive_events@club@delights@pole_dancer@counterclockwise",
         dict_hash_override: 0,
         clip: "cc_idle_00_ped_00",
@@ -292,7 +292,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Spin CW (High)",
+        label: "顺时针绕杆旋转（高位）",
         dict: "scripted@businesses@strip_club@joh@club_joh_vip_pole_dancer@high_c",
         dict_hash_override: 0,
         clip: "high_c_pole_main_trans_high_b_pole_cw_ped_00",
@@ -303,7 +303,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Pose C (Low)",
+        label: "钢管舞姿 C（低位）",
         dict: "scripted@businesses@strip_club@joh@pole_dancer@pose_c_and_d",
         dict_hash_override: 0,
         clip: "c_low_base_ped_00",
@@ -314,7 +314,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Spin CW (Low D)",
+        label: "顺时针绕杆旋转（低位 D）",
         dict: "scripted@businesses@strip_club@joh@club_joh_vip_pole_dancer@low_d",
         dict_hash_override: 0,
         clip: "low_d_pole_main_trans_low_a_pole_cw_ped_00",
@@ -325,7 +325,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Twerk (Front)",
+        label: "扶杆电臀舞（正面）",
         dict: "ambient@scenarios@prop@stripperpole@front@dance@twerk@dancer@female_a@average@base",
         dict_hash_override: 0,
         clip: "base",
@@ -336,7 +336,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Pole Pose A (High)",
+        label: "钢管舞姿 A（高位）",
         dict: "scripted@businesses@strip_club@joh@pole_dancer@pose_a_and_b",
         dict_hash_override: 0,
         clip: "a_high_base_ped_00",
@@ -351,7 +351,7 @@ const POLE_MOVES: &[NativeDanceMove] = &[
 /// Real native street / free-roam standing & floor twerk moves verified in `anim.rpf`.
 const TWERK_MOVES: &[NativeDanceMove] = &[
     NativeDanceMove {
-        label: "Standing Twerk",
+        label: "站立电臀舞",
         dict: "scripted@non_interactive_events@ped_twerk@showoff_twerk",
         dict_hash_override: 0,
         clip: "1f_standing_loop_ped_00",
@@ -362,7 +362,7 @@ const TWERK_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Hands-on-Ground Twerk",
+        label: "撑地电臀舞",
         dict: "scripted@non_interactive_events@ped_twerk@showoff_twerk",
         dict_hash_override: 0,
         clip: "1f_hands_on_ground_loop_ped_00",
@@ -373,7 +373,7 @@ const TWERK_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Street Twerk (Style A)",
+        label: "街头电臀舞（风格 A）",
         dict: "ambient@scenarios@stand@dance@twerk@female_a@average@base",
         dict_hash_override: 0,
         clip: "base",
@@ -384,7 +384,7 @@ const TWERK_MOVES: &[NativeDanceMove] = &[
         base_z_offset: 0.0,
     },
     NativeDanceMove {
-        label: "Street Twerk (Style B)",
+        label: "街头电臀舞（风格 B）",
         dict: "ambient@scenarios@stand@dance@twerk@female_b@average@base",
         dict_hash_override: 0,
         clip: "base",
@@ -400,16 +400,16 @@ const TWERK_MOVES: &[NativeDanceMove] = &[
 /// when within `100m..650m` of pickup (and clear of dense/hostile NPC clusters); falls back to a
 /// `WorldProbe`-validated, low-NPC-density off-axis quiet spot `~220m` away if outside range.
 const SECLUDED_SPOTS: &[(&str, [f32; 3])] = &[
-    ("Vice Beach Quiet Pull-Off", [1855.0, 1410.0, 3.2]),
-    ("Ocean View Back Lot", [1760.0, 980.0, 3.5]),
-    ("Key Lento Cove Pull-Off", [-2260.0, -5450.0, 4.2]),
-    ("Keys Causeway Overlook", [-1940.0, -5210.0, 4.0]),
-    ("Port Gellhorn Motel Back Lot", [-2815.0, 560.0, 4.0]),
-    ("Port Gellhorn Dock Yard", [-3050.0, 420.0, 3.6]),
-    ("Bayside Marina Lot", [420.0, 1180.0, 2.8]),
-    ("South Beach Alley", [1620.0, 240.0, 3.4]),
-    ("Starlet Motel Parking", [-5280.0, 3390.0, 65.0]),
-    ("Ambrosia Industrial Lot", [-3140.0, -6480.0, 3.5]),
+    ("罪恶海滩僻静停车点", [1855.0, 1410.0, 3.2]),
+    ("海景酒店后方空地", [1760.0, 980.0, 3.5]),
+    ("凯伦托海湾僻静处", [-2260.0, -5450.0, 4.2]),
+    ("群岛跨海堤坝观景台", [-1940.0, -5210.0, 4.0]),
+    ("盖尔霍恩港旅馆后院", [-2815.0, 560.0, 4.0]),
+    ("盖尔霍恩港码头货场", [-3050.0, 420.0, 3.6]),
+    ("海湾游艇码头停车场", [420.0, 1180.0, 2.8]),
+    ("南海滩小巷", [1620.0, 240.0, 3.4]),
+    ("星光旅馆停车场", [-5280.0, 3390.0, 65.0]),
+    ("安布罗西亚工业区空地", [-3140.0, -6480.0, 3.5]),
 ];
 
 // ============================================================================

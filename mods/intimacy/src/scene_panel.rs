@@ -668,7 +668,7 @@ fn prepare(binds: &Bindings) -> Result<(), String> {
         if words.trio {
             for line in &mut words.place {
                 if let Line::Row(_, label) = line {
-                    if *label == "Hold + WASD: move both" { *label = "Hold + WASD: move all"; }
+                    if *label == "按住 + WASD：移动双人" || *label == "Hold + WASD: move both" { *label = "按住 + WASD：移动全员"; }
                 }
             }
         }

@@ -86,7 +86,7 @@ impl CompanionSpec {
             outfit_id: Some(MANDY_PIPEWORK_OUTFIT_ID),
             prompt_name_hash: MANDY_PROMPT_NAME_HASH,
             pickup_pos: MANDY_HOUSE_PICKUP_POS,
-            pickup_area_name: "her place in Key Lento",
+            pickup_area_name: "她在凯伦托的住处",
             portrait_tex_id: 0,
             requires_pipework: true,
             is_mandy_bootycall: true,
