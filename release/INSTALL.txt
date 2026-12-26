@@ -1,0 +1,46 @@
+18+ ONLY. VISF-VISE-Port 1.2.0, an unofficial fork of VISF v0.1.25-wip. For game version 1.0.2.1 with VODKA.
+VISE is recommended: without it the scene panel and the Pester pictures are not shown.
+
+1. Close the game.
+2. Remove the original VISF's bbc_mods.dll if you have it. Keep xinput1_4.dll if you use VISE.
+3. Copy visf.dll to mods\visf.dll, and this intimacy folder into mods, beside vodka.exe.
+   It has the animations (packs) and the pictures (pester, apps).
+4. Copy mods.ini next to vodka.exe. VODKA does not come with this file; it is made for this mod,
+   and without it VISF stays off. It turns on the options you see in the screenshots.
+   If you already have a mods.ini, do not replace it: add these lines to it. If it already has
+   some of them, change those, because only the first line of each key counts.
+5. Start the game and open the pause menu. If you see VISF Settings, the mod is installed.
+   If not, look at logs\visf.log.
+
+Coming from 1.0.0:
+- Copy visf.dll AND the intimacy folder. With only the DLL, the ten new animation packs are missing.
+- Copying the folder replaces files with the same name. If you put your own pictures in
+  mods\intimacy\pester or mods\intimacy\apps, copy only intimacy\packs (the pictures are the same as
+  in 1.0.0), or make a copy of yours first and put it back afterwards.
+- Your mods.ini, keys and contacts still work, and the new options need no line.
+
+Off by default, in Pause > VISF Settings > Scenes:
+- Three-Person Scenes (Experimental): up to two companions, and scenes for three.
+
+On by default, in the same place:
+- Fluid Effect in Bodies requires VISE. Hold U during a scene and release to stop.
+  Reassign it under VISF Settings > Keybinds > During a Scene > Fluid Effect.
+  Existing saved shortcuts take priority. Only male rigs with a resolved tip emit.
+  Ground and wall impacts, splashes and puddles are part of the same switch.
+  Puddles grow while hit, fade over the last 2.5 seconds and clear after five
+  seconds without impacts or when the scene ends. If a probe returns no floor,
+  VISF uses the scene's floor estimate. Wall normals use adjacent probes.
+  This experimental build has not been tested in-game. The old 3D option is ignored.
+  Do not load vaca_lechera.luau separately for this effect.
+
+How to use it:
+1. Play as Jason, outside missions and with nobody following you. Walk up to an adult woman on the
+   street or in a club, with empty hands (no weapon).
+2. Hold aim on her from close by (right mouse button, or LT / L2). The options appear at the bottom right.
+3. Keep aiming and choose. Smooth Flirt: E, or D-pad right. Bold Invite Home: C, or right stick click.
+4. If she does not say yes at once, a short chat opens: pick the replies she likes.
+5. If she says yes, she follows you. Aim at her again to see the new options.
+
+To uninstall, delete mods\visf.dll, and delete mods.ini or, if other mods use it, only its
+"intimacy." lines.
+Controls, settings and limits: README.md. The source code is in the same repository.
